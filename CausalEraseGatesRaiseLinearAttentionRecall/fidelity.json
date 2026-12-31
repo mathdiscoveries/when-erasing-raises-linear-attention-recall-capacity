@@ -1,0 +1,584 @@
+{
+  "schema_version": 2,
+  "sources_sha256": "fb498ed5310f0279b958416eba4d78f1d7c4667fe33d7788b6c8c4835b10577b",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "discipline": "stat-ml",
+  "scope": {
+    "axiom_reports": 1004,
+    "compared_theorems": 7,
+    "supporting": 997,
+    "note": "CausalEraseGatesRaiseLinearAttentionRecall/Verify.lean runs #print axioms on 1,004 declarations: the 7 library theorems that prove the statements compared in Challenge.lean and 997 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit. Not every declaration is queried: a helper without its own query is not claimed to have one, and its axioms appear only in the reports of queried declarations that use it. compared_theorems are the statements of Challenge.lean compared with the solution. supporting is the rest of the queries."
+  },
+  "claims": [
+    {
+      "id": "C1.1",
+      "informal_statement": "Then log(rd)/min(r,d) -> 0. [Theorem context: In this regime the half-probability capacities have eventual maxima and obey the asymptotic scale bounds, with matching erasure scales for r eventually at most d squared.]",
+      "lean_theorem": "CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds",
+      "lean_statement_sha256": "96a2708d23f345fe0865c4dd9ac2de857a4458c556a357117268458a226435f2",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "justification": "Part 1 of CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds is this limit, along every sequence with d tending to infinity and d^ε ≤ r ≤ d^(1/ε).",
+      "nonvacuous_witness": "CausalEraseGatesRaiseLinearAttentionRecall.Sanity.causal_linear_attention_erasure_dichotomy_nonvacuous"
+    },
+    {
+      "id": "C1.2",
+      "informal_statement": "These satisfy M_write <= M_low <= M_up. Moreover M_low = M_up if r <= d^2; M_write = M_low = M_up if r <= d; and M_write < M_low if r > d. [Theorem context: For r,d at least two, the lower erasure scale lies between the write-only and upper erasure scales. The lower and upper scales agree for r at most d squared. Above the linear boundary the lower scale strictly exceeds the write-only scale.]",
+      "lean_theorem": "CausalEraseGatesRaiseLinearAttentionRecall.scale_comparisons",
+      "lean_statement_sha256": "3a50276a16cc404d39d46a68c936a9a8cf43e6fb12a0d9db48403fc206425432",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "justification": "Parts 1 to 5 of CausalEraseGatesRaiseLinearAttentionRecall.scale_comparisons give the two inequalities, both coincidences and the strict inequality for all integers r, d ≥ 2, the range on which the scales are introduced.",
+      "nonvacuous_witness": "CausalEraseGatesRaiseLinearAttentionRecall.Sanity.scale_comparisons_nonvacuous"
+    },
+    {
+      "id": "C2.1",
+      "informal_statement": "for every fixed delta in (0,1) there are write-only causal schedules, one for each (m,r,d), such that\n    inf_{2 <= m <= (1-delta) M_write(r,d)} P(A) -> 1. [Theorem context: In this regime each class admits schedules with success tending uniformly to one for integer loads from two through (1−δ) times its lower scale, for fixed δ in (0,1).]",
+      "lean_theorem": "CausalEraseGatesRaiseLinearAttentionRecall.achieving_schedules",
+      "lean_statement_sha256": "2fa66c5a1907863b3f0f68d9b8745c1017809dd48d4d7227f5532d6550cf782e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "CausalEraseGatesRaiseLinearAttentionRecall.achieving_schedules with erase = false gives one admissible schedule for every triple of dimensions and load, with zero erase rate, and the infimum of the success probability over 2 ≤ m ≤ (1-δ) M_write tends to 1. The family is chosen after the sequence and δ, as in the source, which fixes the sequence first.",
+      "nonvacuous_witness": "CausalEraseGatesRaiseLinearAttentionRecall.Sanity.achieving_schedules_nonvacuous"
+    },
+    {
+      "id": "C2.2",
+      "informal_statement": "for every fixed delta > 0,\n    sup_{m >= (1+delta) M_write(r,d)}  sup_{write-only causal schedules} P(A) -> 0. [Theorem context: Under the dimension and sample assumptions of the project, both schedule classes satisfy uniform lower and upper probability limits at their respective scales. The capacity ratio has the stated limits or cluster bounds when the log ratio converges to a positive finite exponent.]",
+      "lean_theorem": "CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy",
+      "lean_statement_sha256": "c2d5ba90aefc37a537e05dc475157e45a0220600bbb6f52fe5b288daff506967",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "Part 2 of CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy states the limit for every δ > 0. The outer supremum runs over all integers m ≥ 2 above the cutoff and the inner one over all admissible write-only schedules.",
+      "nonvacuous_witness": "CausalEraseGatesRaiseLinearAttentionRecall.Sanity.causal_linear_attention_erasure_dichotomy_nonvacuous"
+    },
+    {
+      "id": "C3.1",
+      "informal_statement": "for every fixed delta in (0,1) there are causal schedules, one for each (m,r,d), such that inf_{2 <= m <= (1-delta) M_low(r,d)} P(A) -> 1. [Theorem context: In this regime each class admits schedules with success tending uniformly to one for integer loads from two through (1−δ) times its lower scale, for fixed δ in (0,1).]",
+      "lean_theorem": "CausalEraseGatesRaiseLinearAttentionRecall.achieving_schedules",
+      "lean_statement_sha256": "2fa66c5a1907863b3f0f68d9b8745c1017809dd48d4d7227f5532d6550cf782e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "CausalEraseGatesRaiseLinearAttentionRecall.achieving_schedules with erase = true gives the family of causal schedules and the limit of the infimum over 2 ≤ m ≤ (1-δ) M_low.",
+      "nonvacuous_witness": "CausalEraseGatesRaiseLinearAttentionRecall.Sanity.achieving_schedules_nonvacuous"
+    },
+    {
+      "id": "C3.2",
+      "informal_statement": "for every fixed delta > 0, sup_{m >= (1+delta) M_up(r,d)} sup_{causal schedules} P(A) -> 0, the inner supremum being over all causal scalar gate schedules with b_t in [0,1] and w_t in R. [Theorem context: Under the dimension and sample assumptions of the project, both schedule classes satisfy uniform lower and upper probability limits at their respective scales. The capacity ratio has the stated limits or cluster bounds when the log ratio converges to a positive finite exponent.]",
+      "lean_theorem": "CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy",
+      "lean_statement_sha256": "c2d5ba90aefc37a537e05dc475157e45a0220600bbb6f52fe5b288daff506967",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "Part 4 of CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy states the limit for every δ > 0. CausalEraseGatesRaiseLinearAttentionRecall.Admissible with erase = true allows every erase rate in [0,1] and every real write strength.",
+      "nonvacuous_witness": "CausalEraseGatesRaiseLinearAttentionRecall.Sanity.causal_linear_attention_erasure_dichotomy_nonvacuous"
+    },
+    {
+      "id": "C4.1",
+      "informal_statement": "C_write = (1+o(1)) M_write. [Theorem context: In this regime the half-probability capacities have eventual maxima and obey the asymptotic scale bounds, with matching erasure scales for r eventually at most d squared.]",
+      "lean_theorem": "CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds",
+      "lean_statement_sha256": "96a2708d23f345fe0865c4dd9ac2de857a4458c556a357117268458a226435f2",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "Part 3 of CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds says that the ratio of the write-only capacity to M_write tends to 1. Part 2 shows that the capacity is eventually a true maximum.",
+      "nonvacuous_witness": "CausalEraseGatesRaiseLinearAttentionRecall.Sanity.causal_linear_attention_erasure_dichotomy_nonvacuous"
+    },
+    {
+      "id": "C4.2",
+      "informal_statement": "(1-o(1)) M_low <= C_all <= (1+o(1)) M_up. [Theorem context: In this regime the half-probability capacities have eventual maxima and obey the asymptotic scale bounds, with matching erasure scales for r eventually at most d squared.]",
+      "lean_theorem": "CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds",
+      "lean_statement_sha256": "96a2708d23f345fe0865c4dd9ac2de857a4458c556a357117268458a226435f2",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "Part 4 of CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds gives both inequalities eventually for every fixed δ > 0, which is the meaning of the two o(1) terms.",
+      "nonvacuous_witness": "CausalEraseGatesRaiseLinearAttentionRecall.Sanity.causal_linear_attention_erasure_dichotomy_nonvacuous"
+    },
+    {
+      "id": "C5.1",
+      "informal_statement": "Tends to 1 if rho <= 1;. [Theorem context: Under the dimension and sample assumptions of the project, both schedule classes satisfy uniform lower and upper probability limits at their respective scales. The capacity ratio has the stated limits or cluster bounds when the log ratio converges to a positive finite exponent.]",
+      "lean_theorem": "CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy",
+      "lean_statement_sha256": "c2d5ba90aefc37a537e05dc475157e45a0220600bbb6f52fe5b288daff506967",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "First case of part 5 of CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy, for ρ > 0 with log r / log d tending to ρ. This is the condition r = d^(ρ+o(1)).",
+      "nonvacuous_witness": "CausalEraseGatesRaiseLinearAttentionRecall.Sanity.causal_linear_attention_erasure_dichotomy_nonvacuous"
+    },
+    {
+      "id": "C5.2",
+      "informal_statement": "Tends to (3 rho + 2)/(2 rho + 3). [Theorem context: Under the dimension and sample assumptions of the project, both schedule classes satisfy uniform lower and upper probability limits at their respective scales. The capacity ratio has the stated limits or cluster bounds when the log ratio converges to a positive finite exponent.]",
+      "lean_theorem": "CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy",
+      "lean_statement_sha256": "c2d5ba90aefc37a537e05dc475157e45a0220600bbb6f52fe5b288daff506967",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "Second case of part 5 of CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy, under 1 < ρ ≤ 2.",
+      "nonvacuous_witness": "CausalEraseGatesRaiseLinearAttentionRecall.Sanity.causal_linear_attention_erasure_dichotomy_nonvacuous"
+    },
+    {
+      "id": "C5.3",
+      "informal_statement": "> 1 if 1 < rho <= 2, a function that increases to 8/7 at rho = 2;",
+      "lean_theorem": "CausalEraseGatesRaiseLinearAttentionRecall.gain_curve",
+      "lean_statement_sha256": "1a63b049c29ee55b4649b8ef7be7c8b1b7a8e87735a512dc4299c6f57a4f8303",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "inapplicable",
+      "justification": "CausalEraseGatesRaiseLinearAttentionRecall.gain_curve gives strict increase on [1,2], values above 1 on (1,2] and the value 8/7 at 2."
+    },
+    {
+      "id": "C5.4",
+      "informal_statement": "has all its limit points in [(3 rho + 2)/(3 rho + 1), (3 rho + 2)/(2 rho + 3)]. [Theorem context: Under the dimension and sample assumptions of the project, both schedule classes satisfy uniform lower and upper probability limits at their respective scales. The capacity ratio has the stated limits or cluster bounds when the log ratio converges to a positive finite exponent.]",
+      "lean_theorem": "CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy",
+      "lean_statement_sha256": "c2d5ba90aefc37a537e05dc475157e45a0220600bbb6f52fe5b288daff506967",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "Third case of part 5 of CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy puts every real cluster point of the capacity ratio in this interval when ρ > 2. The clause speaks of real cluster points. The eventual bounds in CausalEraseGatesRaiseLinearAttentionRecall.ratio_bounds also rule out divergence to infinity.",
+      "nonvacuous_witness": "CausalEraseGatesRaiseLinearAttentionRecall.Sanity.causal_linear_attention_erasure_dichotomy_nonvacuous"
+    },
+    {
+      "id": "C5.5",
+      "informal_statement": "Above 1, if rho > 2. [Theorem context: In this regime with log r / log d tending to a positive finite exponent, an eventual fixed capacity gain above one holds exactly when the exponent exceeds one.]",
+      "lean_theorem": "CausalEraseGatesRaiseLinearAttentionRecall.strict_gain",
+      "lean_statement_sha256": "8eb9c4601c39c52b23f7322b1fbe5ab0d81896f5f3500d558967b6944f51d9c6",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "justification": "Part 2 of CausalEraseGatesRaiseLinearAttentionRecall.strict_gain is the strict inequality 1 < (3ρ+2)/(3ρ+1) for ρ > 2. Its part 1 also gives a fixed factor above 1 that the ratio eventually exceeds.",
+      "nonvacuous_witness": "CausalEraseGatesRaiseLinearAttentionRecall.Sanity.strict_gain_nonvacuous"
+    },
+    {
+      "id": "C6.1",
+      "informal_statement": "Statement (b) is false along every sequence in the regime. [Theorem context: In this regime for each class and fixed δ in (0,0.92), the optimal recall supremum over integer loads at least two and at least (1+δ) times the proposed scale tends to one.]",
+      "lean_theorem": "CausalEraseGatesRaiseLinearAttentionRecall.proposed_ceiling_fails",
+      "lean_statement_sha256": "4331f3686d80ae6cc53c48cd30cd0642cefd19501e2f47a2de5b49291e832076",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "Statement (b) asserts the limit 0 for every fixed δ > 0. CausalEraseGatesRaiseLinearAttentionRecall.proposed_ceiling_fails with erase = true gives the limit 1 for every δ in (0, 0.92) along every sequence in the regime, so the asserted limit 0 is impossible.",
+      "nonvacuous_witness": "CausalEraseGatesRaiseLinearAttentionRecall.Sanity.proposed_ceiling_fails_nonvacuous"
+    },
+    {
+      "id": "C6.2",
+      "informal_statement": "M_write(r,d) > rd/(3 log(rd)) = (4/(3 log 2)) M_causal(r,d), and 4/(3 log 2) = 1.923... [Theorem context: For r,d at least two, the lower erasure scale lies between the write-only and upper erasure scales. The lower and upper scales agree for r at most d squared. Above the linear boundary the lower scale strictly exceeds the write-only scale.]",
+      "lean_theorem": "CausalEraseGatesRaiseLinearAttentionRecall.scale_comparisons",
+      "lean_statement_sha256": "3a50276a16cc404d39d46a68c936a9a8cf43e6fb12a0d9db48403fc206425432",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "justification": "Parts 7 to 10 of CausalEraseGatesRaiseLinearAttentionRecall.scale_comparisons give the strict inequality, the identity and 1.923 < 4/(3 log 2) < 1.924.",
+      "nonvacuous_witness": "CausalEraseGatesRaiseLinearAttentionRecall.Sanity.scale_comparisons_nonvacuous"
+    },
+    {
+      "id": "C6.3",
+      "informal_statement": "for every fixed delta in (0, 0.92) write-only schedules already give sup_{m >= (1+delta) M_causal} P(A) -> 1. [Theorem context: In this regime for each class and fixed δ in (0,0.92), the optimal recall supremum over integer loads at least two and at least (1+δ) times the proposed scale tends to one.]",
+      "lean_theorem": "CausalEraseGatesRaiseLinearAttentionRecall.proposed_ceiling_fails",
+      "lean_statement_sha256": "4331f3686d80ae6cc53c48cd30cd0642cefd19501e2f47a2de5b49291e832076",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "CausalEraseGatesRaiseLinearAttentionRecall.proposed_ceiling_fails with erase = false is this limit for every δ in (0, 0.92).",
+      "nonvacuous_witness": "CausalEraseGatesRaiseLinearAttentionRecall.Sanity.proposed_ceiling_fails_nonvacuous"
+    },
+    {
+      "id": "C7.1",
+      "informal_statement": "We prove it does exactly when r outgrows d as a power. [Theorem context: In this regime with log r / log d tending to a positive finite exponent, an eventual fixed capacity gain above one holds exactly when the exponent exceeds one.]",
+      "lean_theorem": "CausalEraseGatesRaiseLinearAttentionRecall.strict_gain",
+      "lean_statement_sha256": "8eb9c4601c39c52b23f7322b1fbe5ab0d81896f5f3500d558967b6944f51d9c6",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "CausalEraseGatesRaiseLinearAttentionRecall.strict_gain shows that a fixed factor above 1 is eventually a lower bound for the capacity ratio if and only if ρ > 1, where log r / log d tends to ρ in (0,∞). The same source file states that reading of the power comparison.",
+      "nonvacuous_witness": "CausalEraseGatesRaiseLinearAttentionRecall.Sanity.strict_gain_nonvacuous"
+    },
+    {
+      "id": "C7.2",
+      "informal_statement": "Without erasing the capacity is rd/(2 log(rd) + log r). [Theorem context: In this regime the half-probability capacities have eventual maxima and obey the asymptotic scale bounds, with matching erasure scales for r eventually at most d squared.]",
+      "lean_theorem": "CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds",
+      "lean_statement_sha256": "96a2708d23f345fe0865c4dd9ac2de857a4458c556a357117268458a226435f2",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "Part 3 of CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds gives this capacity to leading order. The denominator is that of CausalEraseGatesRaiseLinearAttentionRecall.M_write.",
+      "nonvacuous_witness": "CausalEraseGatesRaiseLinearAttentionRecall.Sanity.causal_linear_attention_erasure_dichotomy_nonvacuous"
+    },
+    {
+      "id": "C7.3",
+      "informal_statement": "With it, for r up to d^2, it is rd/(2 log(rd) + log min(r,d)). [Theorem context: In this regime the half-probability capacities have eventual maxima and obey the asymptotic scale bounds, with matching erasure scales for r eventually at most d squared.]",
+      "lean_theorem": "CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds",
+      "lean_statement_sha256": "96a2708d23f345fe0865c4dd9ac2de857a4458c556a357117268458a226435f2",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "Part 5 of CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds gives the ratio limit 1 against CausalEraseGatesRaiseLinearAttentionRecall.M_up whenever r ≤ d² eventually.",
+      "nonvacuous_witness": "CausalEraseGatesRaiseLinearAttentionRecall.Sanity.causal_linear_attention_erasure_dichotomy_nonvacuous"
+    },
+    {
+      "id": "C7.4",
+      "informal_statement": "a gain of up to 8/7. [Theorem context: Under the dimension and sample assumptions of the project, both schedule classes satisfy uniform lower and upper probability limits at their respective scales. The capacity ratio has the stated limits or cluster bounds when the log ratio converges to a positive finite exponent.]",
+      "lean_theorem": "CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy",
+      "lean_statement_sha256": "c2d5ba90aefc37a537e05dc475157e45a0220600bbb6f52fe5b288daff506967",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "justification": "At ρ = 2 the second case of part 5 of CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy has limit (3·2+2)/(2·2+3) = 8/7. For 1 < ρ ≤ 2 its limit is at most 8/7 by CausalEraseGatesRaiseLinearAttentionRecall.gain_curve. The sentence concerns r up to d².",
+      "nonvacuous_witness": "CausalEraseGatesRaiseLinearAttentionRecall.Sanity.causal_linear_attention_erasure_dichotomy_nonvacuous"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_causal",
+      "kind": "division_operator",
+      "justification": "The denominator is log(rd). It is positive for r, d ≥ 2, assumed in CausalEraseGatesRaiseLinearAttentionRecall.scale_comparisons and eventually true in the regime by CausalEraseGatesRaiseLinearAttentionRecall.growing_dims. For rd equal to 0 or 1 the quotient is 0, which affects finitely many terms of a sequence."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_causal",
+      "kind": "junk_value_api",
+      "justification": "Real.log is taken at rd and at 2. For r, d ≥ 2 both arguments exceed 1. Lean sets log 0 = 0, which matters only when r or d is 0."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_low",
+      "kind": "division_operator",
+      "justification": "The outer denominator is 2 log(rd) plus a nonnegative penalty, positive for r, d ≥ 2. The inner quotient r/d is real division, read only when r > d."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_low",
+      "kind": "junk_value_api",
+      "justification": "Real.log is taken at rd, r, d and r/d. All are positive for r, d ≥ 2."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_up",
+      "kind": "division_operator",
+      "justification": "The denominator 2 log(rd) + log min(r,d) is positive for r, d ≥ 2."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_up",
+      "kind": "junk_value_api",
+      "justification": "Real.log is taken at rd and at min(r,d), both at least 2 when r, d ≥ 2."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_write",
+      "kind": "division_operator",
+      "justification": "The denominator 2 log(rd) + log r is positive for r, d ≥ 2."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_write",
+      "kind": "junk_value_api",
+      "justification": "Real.log is taken at rd and at r, both at least 2 when r, d ≥ 2."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.Perfect",
+      "kind": "shadows_library_name",
+      "justification": "Mathlib has an unrelated Perfect for sets. Inside the namespace the name resolves to CausalEraseGatesRaiseLinearAttentionRecall.Perfect, whose arguments are a schedule and a sample, and the packet prints that resolved constant."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.achieving_schedules",
+      "kind": "division_operator",
+      "justification": "The only division is 1/ε with ε in (0,1)."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.achieving_schedules",
+      "kind": "junk_value_api",
+      "justification": "sInf is over success probabilities, bounded below by 0. An empty set gives 0, which works against the limit 1. The cutoff tends to infinity by CausalEraseGatesRaiseLinearAttentionRecall.cutoff_grows, so the set is nonempty eventually."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.achieving_schedules",
+      "kind": "nat_truncating_sub",
+      "justification": "The subtraction 1 - δ is in the reals."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.capacity",
+      "kind": "junk_value_api",
+      "justification": "sSup on natural numbers gives 0 for an unbounded set. Part 2 of CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds shows that eventually the value is the greatest feasible length, for both classes."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds",
+      "kind": "division_operator",
+      "justification": "Divisions are 1/ε, a logarithm over min(r,d), and capacities over scales. By CausalEraseGatesRaiseLinearAttentionRecall.growing_dims all denominators are positive eventually, and only eventual behaviour is stated."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds",
+      "kind": "junk_value_api",
+      "justification": "Real.log is taken at rd, which is eventually at least 4."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds",
+      "kind": "nat_truncating_sub",
+      "justification": "The subtraction 1 - δ is in the reals. For δ ≥ 1 the lower bound is nonpositive and holds trivially."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy",
+      "kind": "division_operator",
+      "justification": "Divisions are 1/ε, log r / log d, the capacity ratio and two rational functions of ρ > 0. The denominators log d and the write-only capacity are positive eventually, and the rational denominators are positive."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy",
+      "kind": "junk_value_api",
+      "justification": "An empty sInf gives 0, which works against the limit 1. Each sSup is over a nonempty set of loads with values in [0,1] once r, d ≥ 2, by CausalEraseGatesRaiseLinearAttentionRecall.sup_bounds, so the limit 0 does not come from a default value. Real.log is at arguments eventually above 1."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy",
+      "kind": "nat_truncating_sub",
+      "justification": "The subtraction 1 - δ is in the reals."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.feasible",
+      "kind": "division_operator",
+      "justification": "1/2 is compared with a real probability, so the division is real and equals one half."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.gain_curve",
+      "kind": "division_operator",
+      "justification": "The denominator 2x+3 is at least 5 on [1,2]."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.memory",
+      "kind": "nat_truncating_sub",
+      "justification": "The subtraction 1 - b k kᵀ is between real matrices."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.proposed_ceiling_fails",
+      "kind": "division_operator",
+      "justification": "The division in the statement is 1/ε with ε in (0,1)."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.proposed_ceiling_fails",
+      "kind": "junk_value_api",
+      "justification": "sSup is over a nonempty set of loads with values in [0,1] once r, d ≥ 2, by CausalEraseGatesRaiseLinearAttentionRecall.sup_bounds. A default value 0 would work against the limit 1."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.scale_comparisons",
+      "kind": "division_operator",
+      "justification": "r, d ≥ 2 makes log(rd), d and log 2 positive, and these occur in the denominators."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.scale_comparisons",
+      "kind": "junk_value_api",
+      "justification": "Real.log is taken at rd, r/d and 2, all positive under r, d ≥ 2."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.spherical",
+      "kind": "division_operator",
+      "justification": "The inverse is that of the total mass, an extended nonnegative real. For q ≥ 1, CausalEraseGatesRaiseLinearAttentionRecall.spherical_probability shows that the result is a probability measure. For q = 0 the sphere is empty and the measure is zero."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.strict_gain",
+      "kind": "division_operator",
+      "justification": "Divisions are 1/ε, log r / log d, the capacity ratio and (3ρ+2)/(3ρ+1). The first three have denominators that are positive eventually or by hypothesis, and 3ρ+1 > 0 for ρ > 0."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.strict_gain",
+      "kind": "junk_value_api",
+      "justification": "Real.log is taken at r and at d, both eventually at least 2."
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.supRecall",
+      "kind": "junk_value_api",
+      "justification": "The set is nonempty by CausalEraseGatesRaiseLinearAttentionRecall.strategies_nonempty, and for r, d ≥ 2 its supremum lies in [0,1] by CausalEraseGatesRaiseLinearAttentionRecall.sup_bounds."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "CausalEraseGatesRaiseLinearAttentionRecall.capacity",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, in the corollary on when erasing helps of our write-up.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The supremum in the natural numbers of CausalEraseGatesRaiseLinearAttentionRecall.feasible for the given mode and dimensions. It is the largest feasible length when that set is bounded and Lean returns 0 when it is unbounded. The definition assumes nothing about r and d. CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds proves that in the regime it is eventually the greatest element."
+    },
+    {
+      "decl": "CausalEraseGatesRaiseLinearAttentionRecall.feasible",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, in the corollary on when erasing helps of our write-up.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The set of natural numbers k such that every load m with 2 ≤ m ≤ k has an admissible schedule in the given mode with CausalEraseGatesRaiseLinearAttentionRecall.recallProb at least 1/2. The schedule may change with m. The lengths 0 and 1 always belong, since no load is then tested."
+    },
+    {
+      "decl": "CausalEraseGatesRaiseLinearAttentionRecall.recallProb",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, in the Setting section of our write-up.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The real value of CausalEraseGatesRaiseLinearAttentionRecall.sampleLaw on the set of samples where CausalEraseGatesRaiseLinearAttentionRecall.Perfect holds. The definition takes any schedule and does not require it to be admissible. CausalEraseGatesRaiseLinearAttentionRecall.perfect_measurable proves the event measurable for admissible schedules."
+    },
+    {
+      "decl": "CausalEraseGatesRaiseLinearAttentionRecall.Perfect",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, in the Setting section of our write-up.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "For all ordered pairs of distinct indices, the value stored with the queried key has strictly larger inner product with the final readout than the other value. Ties fail. For m = 0 or 1 there is no such pair and the condition holds."
+    },
+    {
+      "decl": "CausalEraseGatesRaiseLinearAttentionRecall.Direction",
+      "discipline": "stat-ml",
+      "canonical_reference": "Roman Vershynin, High-Dimensional Probability, Cambridge University Press, 2018 (uniform distribution on the unit sphere). Stated in the Setting section of our write-up.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The points of norm 1 in real Euclidean space of dimension q, as a subtype. For q = 0 it is empty. The definition assumes nothing about q."
+    },
+    {
+      "decl": "CausalEraseGatesRaiseLinearAttentionRecall.memory",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, in the Setting section of our write-up. The delta-rule update for linear attention is in Imanol Schlag, Kazuki Irie, and Jurgen Schmidhuber, Linear Transformers Are Secretly Fast Weight Programmers, arXiv:2102.11174v3, 2021.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Starting from the zero matrix with r rows and d columns, it processes times in increasing order. Each time multiplies on the right by I - b k kᵀ and then adds w v kᵀ, with (b, w) the gates at that prefix of the sample. It accepts any schedule, with no bound on b or w."
+    },
+    {
+      "decl": "CausalEraseGatesRaiseLinearAttentionRecall.Sample",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, in the Setting section of our write-up.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "A function from the m times to pairs of a unit key in dimension d and a unit value in dimension r, key first. It is a type of outcomes and carries no probability law."
+    },
+    {
+      "decl": "CausalEraseGatesRaiseLinearAttentionRecall.Schedule",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, in the Setting section of our write-up.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "For each time t, a function from the pairs at times up to and including t to two real numbers, the erase rate and the write strength. Dependence on later pairs is impossible by type. Measurability and the range of the erase rate are not part of this definition; CausalEraseGatesRaiseLinearAttentionRecall.Admissible states them."
+    },
+    {
+      "decl": "CausalEraseGatesRaiseLinearAttentionRecall.sampleLaw",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, in the Setting section of our write-up.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The product over m times of the product of CausalEraseGatesRaiseLinearAttentionRecall.spherical in dimension d for the key and in dimension r for the value. The definition assumes nothing about the dimensions. CausalEraseGatesRaiseLinearAttentionRecall.sampleLaw_probability proves total mass 1 when r and d are nonzero."
+    },
+    {
+      "decl": "CausalEraseGatesRaiseLinearAttentionRecall.spherical",
+      "discipline": "stat-ml",
+      "canonical_reference": "Roman Vershynin, High-Dimensional Probability, Cambridge University Press, 2018 (uniform distribution on the unit sphere). Stated in the Setting section of our write-up.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Surface measure on the unit sphere of dimension q, induced by Euclidean volume and multiplied by the inverse of its total mass. The definition assumes nothing about q, and for q = 0 it is the zero measure. CausalEraseGatesRaiseLinearAttentionRecall.spherical_probability proves total mass 1 for nonzero q."
+    },
+    {
+      "decl": "CausalEraseGatesRaiseLinearAttentionRecall.Admissible",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, in the Setting section of our write-up.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Every gate function is Borel measurable in the prefix, and its erase rate lies in [0,1] at every history. When the Boolean is false the erase rate is 0 at every history. The write strength is any real number in both modes."
+    },
+    {
+      "decl": "CausalEraseGatesRaiseLinearAttentionRecall.M_up",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, in the paragraph on the scales of our write-up.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The real number rd / (2 log(rd) + log min(r,d)) with natural logarithms. The definition assumes nothing about r and d. Lean gives the value 0 when rd = 0 and when r = d = 1."
+    },
+    {
+      "decl": "CausalEraseGatesRaiseLinearAttentionRecall.M_low",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, in the paragraph on the scales of our write-up.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The real number rd / (2 log(rd) + Λ), where Λ is log r if r ≤ d and the larger of log d and log(r/d) otherwise. The definition assumes nothing about r and d. Lean gives the value 0 when rd = 0 and when r = d = 1."
+    },
+    {
+      "decl": "CausalEraseGatesRaiseLinearAttentionRecall.supRecall",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, in the two theorems on capacity of our write-up.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The real supremum of CausalEraseGatesRaiseLinearAttentionRecall.recallProb over schedules admissible in the given mode, at fixed dimensions and load. It does not assert that the supremum is attained. The definition assumes nothing about r and d. CausalEraseGatesRaiseLinearAttentionRecall.sup_bounds places the value in [0,1] for r, d ≥ 2."
+    },
+    {
+      "decl": "CausalEraseGatesRaiseLinearAttentionRecall.M_write",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, in the paragraph on the scales of our write-up.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The real number rd / (2 log(rd) + log r) with natural logarithms. The definition assumes nothing about r and d. Lean gives the value 0 when rd = 0 and when r = d = 1."
+    },
+    {
+      "decl": "CausalEraseGatesRaiseLinearAttentionRecall.M_causal",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, in the corollary on the original question of our write-up.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The real number ((log 2)/4) rd / log(rd) with natural logarithms. The definition assumes nothing about r and d. Lean gives the value 0 when rd is 0 or 1."
+    }
+  ]
+}

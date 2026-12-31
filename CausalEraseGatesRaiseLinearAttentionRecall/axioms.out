@@ -1,0 +1,1634 @@
+'CausalEraseGatesRaiseLinearAttentionRecall.scale_comparisons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.gain_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.from_thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.refute_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.perfect_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.gap_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.pair_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.window_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.perfect_of_margins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.schedules_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.projection_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.projection_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.cap_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.square_projection_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.noise_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.unit_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.small_load_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.fourth_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.negative_square_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.psd_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.cap_moderate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.centered_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.image_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.bilinear_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.danger_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.diagonal_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.large_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.mode_load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.repair_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.initial_write' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.short_epoch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.repair_gates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.adaptive_write' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.no_clipping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.adaptive_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.clipped_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.root_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.partial_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.full_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.root_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.ideal_shrinkage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.prefix_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.row_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.gram_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.product_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.affine_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.carried_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_dynamics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.factor_resampling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.fresh_factor_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.frobenius_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.entry_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.prefix_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.suffix_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.product_bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.truncated_transform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.projection_chernoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.projection_mass_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.projection_mass_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.ball_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sphere_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.energy_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.energy_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.robust_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.robust_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.covariance_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.ball_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.gaussian_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.gaussian_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.gaussian_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.gaussian_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.product_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.rearrange_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.projected_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.key_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.key_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.projected_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.flat_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.flat_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.absorb_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.columns_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.flat_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.flat_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.operator_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.operator_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.flat_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.flat_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sample_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.flat_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.covariance_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.flat_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.flat_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.score_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.full_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.flat_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.residual_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.flat_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.diagonal_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.diagonal_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.large_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.energy_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.matrix_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.restricted_scores' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.score_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.score_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.score_few' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.adjoint_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.singular_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.frame_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.frame_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.frame_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.frame_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.residual_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.adjoint_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.spectral_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.old_items' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.old_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.many_chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.small_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.large_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.cover_centres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sparse_neighbours' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.block_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.poles_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.block_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.block_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.encode_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.cover_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.factor_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sparse_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.block_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sparse_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.count_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.hit_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.signed_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.hemisphere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.cap_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.late_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.readout_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.single_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.cap_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.all_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.window_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.hit_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.many_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.crossing_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.crossing_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.scaled_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.crossing_exponents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.crossing_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.crossing_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.old_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.log_cutoffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.window_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.old_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.subsample_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.exceptional_section' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.old_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.old_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.miss_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.miss_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.window_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.window_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.crossing_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.memory_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.window_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.prefix_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.score_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.window_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.late_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.readout_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.negative_write' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.persistence_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.persistence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.positive_transform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.positive_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.late_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.both_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.late_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.adjoint_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.fresh_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.late_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.discard_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.late_pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.bad_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.late_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.late_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.late_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.old_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.inner_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.protection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.finite_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.window_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.uniform_upper_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.upper_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.eventual_maxima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.radial_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.radial_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.radial_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.radial_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.integral_refresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.radial_process' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.vector_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.scaled_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.vector_concentration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.independent_concentration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.scalar_exp_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.mixed_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.mixed_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.mixed_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.mixed_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.exp_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.trace_exp_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.trace_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.trace_square_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.compensated_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.compensated_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.resampled_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.pair_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.decouple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.exp_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.weight_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.compensated_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.trace_decouple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.trace_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.trace_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.trace_norm_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sum_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sum_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sum_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.matrix_laplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.variance_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.matrix_concentration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.column_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.dilation_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.blocks_le_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.transpose_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.transpose_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.outer_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.inner_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.rectangular_concentration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.integral_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.outer_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.inner_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.raw_concentration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.projector_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.rank_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.rank_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.matrix_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.projector_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.weighted_projector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.rank_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.rank_concentration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.coordinate_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.rank_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.correction_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.subset_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.main_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.keys_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.pair_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.frobenius_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.cross_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.cross_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.before_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.refresh_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.cutSum_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.cutSum_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.crossSum_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.crossSum_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.crossSum_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.no_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.main_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.op_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.op_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.gram_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.image_deviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.fresh_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.image_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.fresh_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.main_images' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.writes_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.writes_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.writes_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.writes_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.writes_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.writes_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.writes_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.writes_off_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.fresh_image_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.omitted_readouts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.omitted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.add_unit_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.omitted_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.omitted_rival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.group_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.score_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.row_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.column_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.few_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.short_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.score_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.block_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.all_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.deleted_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.block_union_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.energy_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.retained_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.energy_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.omitted_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.block_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.main_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.block_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.finite_main_lists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sparse_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sparse_concentration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sparse_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sampled_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sampled_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.bounded_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.bounded_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sparse_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sparse_rank_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_rank_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_sampled_adjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.residual_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.residual_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.residual_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_score_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_sampled_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.unit_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.outer_moment_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.danger_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.danger_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.danger_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.danger_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.measurable_selection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.danger_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.danger_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.danger_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.correction_summand_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.correction_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.indicator_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.indicator_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.indicator_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.indicator_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.correction_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.correction_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.repair_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_frozen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.repair_eval_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.repair_eval_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_key_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_pole_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_indicator_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_score_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.keys_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.keys_covariance_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.failure_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.failure_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.test_list_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.test_list_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.test_correction_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.test_correction_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.test_correction_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.test_batch_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.repair_batch_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.repair_batch_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.omitted_frozen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.omitted_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.initial_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.initial_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.initial_omission' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.hit_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.hit_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.initial_rival_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.initial_own_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.initial_rival_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.initial_own_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.initial_rival_indicator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.initial_own_indicator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.combine_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.combine_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.combine_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.combine_frobenius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.combine_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.combine_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.uniform_batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.initial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.initial_batches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.initial_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sum_image_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.later_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.later_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.cross_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.later_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.twice_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.later_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.later_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.later_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.later_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.measurable_fresh_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.measurable_fresh_image_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.epoch_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.epoch_images' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.epoch_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.residual_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.epoch_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.epoch_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.epoch_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sum_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.tested_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.weight_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.weight_absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.correction_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.weighted_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.gate_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.gate_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.unit_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.pole_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.weighted_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.weighted_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.weighted_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.weighted_frobenius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.weighted_operator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.weighted_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.weighted_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.epoch_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.epoch_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.epoch_pair_noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.epoch_norm_noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.epoch_noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_two_fraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_column_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_row_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_pair_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_score_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.charge_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_adjoint_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_image_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_norm_errors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.epoch_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.epoch_weight_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sparse_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sparse_key_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sparse_mixed_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.scaled_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.scaled_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.scaled_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.scaled_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.value_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.omitted_value_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.omitted_value_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.projected_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.projected_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.restore_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.restore_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.omit_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.omit_frob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.omit_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.omitted_key_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.omitted_carried_term' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.omitted_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.omitted_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.omitted_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.projected_incoherence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.ordered_concentration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.factor_mul_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.factor_prefix_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.factor_prefix_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.factor_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.centered_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.projector_frob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.projector_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.projector_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.suffix_projector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.test_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.increment_projector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.test_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.factor_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.product_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.product_concentration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.product_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.key_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.product_root_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.product_list_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.product_power_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.product_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.product_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.carried_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.carried_projection_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.carried_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.carried_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.carried_frobenius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.carried_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.carried_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.carried_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.carried_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.carried_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.carried_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.carried_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.carried_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.key_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.failure_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.carried_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.product_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.contraction_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_displacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.product_displacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.subproduct_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.carried_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.diagonal_replacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_noise_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.euclidean_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.omit_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.factor_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.factor_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.omitted_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.product_frobenius_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.product_column_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.product_row_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.key_factor_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.fresh_omitted_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_dynamics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_clipped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.subproduct_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.subproduct_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.split_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.split_norms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.fresh_batch_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.factor_cost_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.test_row_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.test_row_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.test_row_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.old_product_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.old_product_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_gate_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_total_frob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.operator_by_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_total_operator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_total_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_total_column' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_total_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.advance_memory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.advance_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.advance_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.advance_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.advance_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.advance_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.advance_writes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.advance_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.prefix_design' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.advance_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.cut_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.cut_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.cut_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.cut_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_correction_symmetric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_correction_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_correction_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.prefix_unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.extend_write' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.initial_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.past_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.later_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.extend_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.flag_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.flag_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_omissions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_omissions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.flag_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.last_rivals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.drift_to_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.later_rival_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.main_rival_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.main_own_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.fresh_gap_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.perfect_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.trajectory_recall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.overlap_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.shrink_recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.log_pair_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.log_budget_eventual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.log_budget_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.log_batch_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.log_flag_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.last_batch_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.initial_write_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.later_write_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_weight_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.short_batch_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_cutoff_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_displacement_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.noise_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.noise_budget_clean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.projection_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.weight_tail_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.weight_absolute_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_operator_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_noise_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_noise_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_tail_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_product_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.covariance_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_variance_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_norm_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_score_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_operator_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.first_list_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.next_list_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.test_failure_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_failure_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_failure_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_specialized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_specialized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_failure_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.initial_failure_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_count_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.later_failure_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.initial_specialized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.later_specialized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.initial_list_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_cutoff_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.list_result_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_result_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.product_bias_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_result_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_score_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.omitted_energy_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.omitted_overlap_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.flag_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.omission_failure_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.projected_specialized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.flag_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.flag_specialized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.count_specialized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.fresh_repair_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.fresh_repair_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.fresh_failure_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.repair_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.main_frobenius_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.main_ratio_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.main_operator_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.deleted_size_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.deleted_error_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.block_enumeration_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.main_tail_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.main_list_failure_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.repair_cap_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.repair_slack_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.main_omitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.main_specialized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.inner_movement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.image_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.deletion_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.two_deletions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.restored_images' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.main_readouts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.readout_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.readout_overlap_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.readout_failure_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.readout_specialized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sample_coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.main_statistics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.initial_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.main_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.later_cap_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.later_cap_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.later_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.later_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.last_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.epoch_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.stage_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.stage_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.stage_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.stage_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.stage_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.stage_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.stage_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.stage_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.stage_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.stage_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.stage_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.stage_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.stage_pre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.stage_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.root_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.stage_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.stage_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.stage_transpose_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.stage_pre_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.stage_shrink_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_stage_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.path_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.value_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.path_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.path_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.path_recall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.path_signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.path_induct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.chain_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.chain_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.schedule_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.chain_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.chain_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.chain_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.repair_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.batch_projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_repair_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_batch_ready' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_batch_ready' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.flag_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.history_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.initial_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.later_write_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.later_erase_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.assemble_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.chain_success' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.failure_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.chain_failure_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.chain_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.rounding_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.repair_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.large_load_eventual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.cutoff_grows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.lower_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.achieving_schedules' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.strict_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.proposed_ceiling_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.admissible_full_erase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.admissible_write' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.advance_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.advance_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.axis_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.axis_energy_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.batch_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.batch_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.capacity_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.capacity_scalar_not_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.causal_linear_attention_erasure_dichotomy_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.change_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.change_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.correction_changes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.correction_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.cross_repeat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.cross_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.cut_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.cut_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.cutoff_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.cutoff_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.danger_overflow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.danger_passes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.direction_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.direction_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.empty_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.erase_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.erase_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.extension_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.extension_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.feasible_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.feasible_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.flat_failure_negative_tolerance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.flat_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.flat_no_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.flat_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.full_erase_not_write_only' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.gain_curve_domain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.initial_changes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.initial_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.initial_tests_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.initial_tests_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.inner_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.later_tests_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.later_tests_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.lower_scale_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.lower_scale_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.memory_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.memory_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.memory_repeated_key' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.over_erase_rejected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.perfect_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.perfect_tie_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.projected_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.projected_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.proposed_scale_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.proposed_scale_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.recallProb_not_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.recallProb_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.repair_changes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.repair_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.retained_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.retained_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.rows_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.rows_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.sampleLaw_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.sampleLaw_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.sample_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.sample_varies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.scalar_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.scale_comparisons_nonvacuous' does not depend on any axioms
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.schedule_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.schedule_varies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.spherical_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.spherical_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.stage_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.stage_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.supRecall_not_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.supRecall_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.tests_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.tests_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.upper_scale_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.upper_scale_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.write_scale_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.write_scale_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.writes_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.writes_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.abs_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.adaptive_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.angular_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.auxiliary_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.baseline_grows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.baseline_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.bilinear_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.bilinear_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.bound_cluster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.cap_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.capacity_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.centered_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.centered_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.coefficient_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.coord_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.coordinate_recurrence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.coordinate_resampling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.cosh_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.deviation_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.deviation_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.deviation_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.diagonal_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.dim_log_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.direction_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.dot_real_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.energy_le_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.epoch_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.erase_deviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.even_moment_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.eventual_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.factorial_two_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.first_epoch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.form_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.fourth_paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.fourth_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.fourth_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.fresh_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.fresh_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.gate_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.growing_dims' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.integral_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.key_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.last_epoch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.linear_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.log_side_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.low_grows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.lower_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.memory_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.memory_write' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.mixed_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.mixture_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.mode_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.moment_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.negative_exp_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.optimal_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.orthogonal_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.pair_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.penalties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.plane_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.prob_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.prob_le_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.product_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.projection_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.projection_mgf_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.projection_recurrence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.projection_series' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.psd_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.psd_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.quadratic_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.ratio_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.ratio_penalties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.raw_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.raw_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.relative_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.residual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.residual_of_defeat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.rival_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.root_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.root_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.rounded_epochs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.row_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sampleLaw_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sample_size_grows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.scalar_exp_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.scale_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.scaled_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.score_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.section_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.select_schedules' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.side_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.small_load_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.spectral_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.spectral_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.spectrum_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sphere_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sphere_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.spherical_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.strategies_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.sup_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.tilt_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.tilt_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.tilted_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.tilted_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.trace_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.unit_bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.unit_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.unit_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.unit_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.upper_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.value_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_grows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_le_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.write_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.achieving_schedules_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.proposed_ceiling_fails_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CausalEraseGatesRaiseLinearAttentionRecall.Sanity.strict_gain_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

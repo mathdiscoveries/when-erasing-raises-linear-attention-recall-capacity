@@ -1,0 +1,235 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "688acefc84ba76800722653d3e10d353fd8aa52379889ed8b307ae09478b3f34",
+    "lake-manifest.json": "2cae89cbd3be8e0560104ed76146f63a10124b5c03bc25d5422268f1272805fb",
+    "lakefile.toml": "194946a6401acb135ebbfd344803e4edddf2010ffe3bef5fcba4e03b90fcb9d3",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "857d6f86785adca27c1e92e57b2dddc719fc51a786e4506eedaee1a5ed0d4372",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_causal",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_causal",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_low",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_low",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_up",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_up",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_write",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_write",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.Perfect",
+        "details": [
+          "Perfect"
+        ],
+        "kind": "shadows_library_name"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.achieving_schedules",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.achieving_schedules",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.capacity",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy",
+        "details": [
+          "InfSet.sInf",
+          "Real.log",
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.feasible",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.gain_curve",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.proposed_ceiling_fails",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.proposed_ceiling_fails",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.scale_comparisons",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.scale_comparisons",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.spherical",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at ENNReal"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.strict_gain",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.strict_gain",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.supRecall",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      }
+    ],
+    "nonvacuity": {
+      "CausalEraseGatesRaiseLinearAttentionRecall.achieving_schedules": "∃ (ε : ℝ) (_ : ε ∈ Set.Ioo 0 1) (r : ℕ → ℕ) (d : ℕ → ℕ) (_ : Filter.Tendsto d Filter.atTop Filter.atTop) (_ : ∀ (n : ℕ), ↑(d n) ^ ε ≤ ↑(r n) ∧ ↑(r n) ≤ ↑(d n) ^ (1 / ε)) (erase : Bool) (δ : ℝ) (_ : δ ∈ Set.Ioo 0 1), True",
+      "CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds": "∃ (ε : ℝ) (_ : ε ∈ Set.Ioo 0 1) (r : ℕ → ℕ) (d : ℕ → ℕ) (_ : Filter.Tendsto d Filter.atTop Filter.atTop) (_ : ∀ (n : ℕ), ↑(d n) ^ ε ≤ ↑(r n) ∧ ↑(r n) ≤ ↑(d n) ^ (1 / ε)), True",
+      "CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy": "∃ (ε : ℝ) (_ : ε ∈ Set.Ioo 0 1) (r : ℕ → ℕ) (d : ℕ → ℕ) (_ : Filter.Tendsto d Filter.atTop Filter.atTop) (_ : ∀ (n : ℕ), ↑(d n) ^ ε ≤ ↑(r n) ∧ ↑(r n) ≤ ↑(d n) ^ (1 / ε)), True",
+      "CausalEraseGatesRaiseLinearAttentionRecall.gain_curve": "True",
+      "CausalEraseGatesRaiseLinearAttentionRecall.proposed_ceiling_fails": "∃ (ε : ℝ) (_ : ε ∈ Set.Ioo 0 1) (r : ℕ → ℕ) (d : ℕ → ℕ) (_ : Filter.Tendsto d Filter.atTop Filter.atTop) (_ : ∀ (n : ℕ), ↑(d n) ^ ε ≤ ↑(r n) ∧ ↑(r n) ≤ ↑(d n) ^ (1 / ε)) (δ : ℝ) (_ : δ ∈ Set.Ioo 0 0.92) (erase : Bool), True",
+      "CausalEraseGatesRaiseLinearAttentionRecall.scale_comparisons": "∃ (r : ℕ) (d : ℕ) (_ : 2 ≤ r) (_ : 2 ≤ d), True",
+      "CausalEraseGatesRaiseLinearAttentionRecall.strict_gain": "∃ (ε : ℝ) (_ : ε ∈ Set.Ioo 0 1) (r : ℕ → ℕ) (d : ℕ → ℕ) (_ : Filter.Tendsto d Filter.atTop Filter.atTop) (_ : ∀ (n : ℕ), ↑(d n) ^ ε ≤ ↑(r n) ∧ ↑(r n) ≤ ↑(d n) ^ (1 / ε)) (ρ : ℝ) (_ : 0 < ρ) (_ : Filter.Tendsto (fun (n : ℕ) => Real.log ↑(r n) / Real.log ↑(d n)) Filter.atTop (nhds ρ)), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "CausalEraseGatesRaiseLinearAttentionRecall.achieving_schedules": "2fa66c5a1907863b3f0f68d9b8745c1017809dd48d4d7227f5532d6550cf782e",
+      "CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds": "96a2708d23f345fe0865c4dd9ac2de857a4458c556a357117268458a226435f2",
+      "CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy": "c2d5ba90aefc37a537e05dc475157e45a0220600bbb6f52fe5b288daff506967",
+      "CausalEraseGatesRaiseLinearAttentionRecall.gain_curve": "1a63b049c29ee55b4649b8ef7be7c8b1b7a8e87735a512dc4299c6f57a4f8303",
+      "CausalEraseGatesRaiseLinearAttentionRecall.proposed_ceiling_fails": "4331f3686d80ae6cc53c48cd30cd0642cefd19501e2f47a2de5b49291e832076",
+      "CausalEraseGatesRaiseLinearAttentionRecall.scale_comparisons": "3a50276a16cc404d39d46a68c936a9a8cf43e6fb12a0d9db48403fc206425432",
+      "CausalEraseGatesRaiseLinearAttentionRecall.strict_gain": "8eb9c4601c39c52b23f7322b1fbe5ab0d81896f5f3500d558967b6944f51d9c6"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "CausalEraseGatesRaiseLinearAttentionRecall"
+}

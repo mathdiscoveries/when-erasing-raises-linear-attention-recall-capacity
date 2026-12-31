@@ -1,0 +1,70 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "66f010d9f28ea017c278f616a40b80994af46be409773e28caf3b770dcfdde01",
+      "source_lines": 41,
+      "reader_sha256": "64a36fde801ee804fbeb069ab582c4cc8524cb7615caa909240f91244ace275c",
+      "reader_lines": 146,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "c4a51a02ee59ef63e8dc5593a63aa217700ce9ee97678832cc6ab58403ba95b3",
+      "source_lines": 9,
+      "reader_sha256": "dc6f7e6d732f21ed9d796402531aa2a271f3fe2f6ea2c96846a2f523d53ee5d2",
+      "reader_lines": 10,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "CausalEraseGatesRaiseLinearAttentionRecall/fidelity-packet-record.json",
+      "source_sha256": "eedfceed3407d3f6a564bf1b267f2629bc989a5c4403d558b1b0219a1233fc0e",
+      "source_lines": 240,
+      "reader_sha256": "099d4913d2c946bc6a3d80409ffad265186a6abd653c42eca46eea4872bb121e",
+      "reader_lines": 235,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "CausalEraseGatesRaiseLinearAttentionRecall/fidelity.json",
+      "source_sha256": "1166739ece6b9eb59c8d28db6854ad15ac0de47b21a8422fa4a6a9152560c589",
+      "source_lines": 607,
+      "reader_sha256": "ae050b879e0df0613f11a3eaceed0b2a6eeb2d220b4b2c8470f202def1cc5d09",
+      "reader_lines": 584,
+      "summary": "standalone reader metadata export; reader prose normalized"
+    },
+    {
+      "path": "CausalEraseGatesRaiseLinearAttentionRecall/receipt.json",
+      "source_sha256": "11202f54a81aa1a76504d351b21ac4d91b7fa59f9f43d2dfbdfeff1ce23ff24f",
+      "source_lines": 13335,
+      "reader_sha256": "83052e49b907b7b2be29a966872fce55bb903883c449009f3c1504949590cdbb",
+      "reader_lines": 12618,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "da007acb7c24ab2b63d707fe12263531bcd3b7874a7fb91f6e55e5a6fc8688cc",
+      "source_lines": 96,
+      "reader_sha256": "5dcbf2b8dc9e774fce736cf2f3aaf84d06bf96a02bd402ea7b21fd4f867f6c22",
+      "reader_lines": 98,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "2e82b29c66839806af4745fd7ba17398deda2fd06cd3aa8f858c425be77c7850",
+      "source_lines": 344,
+      "reader_sha256": "7e6820e95dec55300c29c06eb0f5b91120c45333e45085ddc575d18b8591016f",
+      "reader_lines": 345,
+      "summary": "standalone reader metadata export; claim counts taken from the audit receipt"
+    },
+    {
+      "path": "sources/proof.md",
+      "source_sha256": "f2645341e956a7d3cf680ff22f2ffeeabf3f7807716c09c5f6c9b4a407d0c54f",
+      "source_lines": 460,
+      "reader_sha256": "3260ae17c7d2eb16f2b59115fd5864588dbcd7de1146402494af526e055b7985",
+      "reader_lines": 460,
+      "summary": "reader prose normalized"
+    }
+  ]
+}

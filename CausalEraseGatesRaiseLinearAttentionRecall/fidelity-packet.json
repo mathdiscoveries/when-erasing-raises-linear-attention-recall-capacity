@@ -1,0 +1,406 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "CausalEraseGatesRaiseLinearAttentionRecall.Admissible",
+      "type": "{r d m : ℕ} → Bool → CausalEraseGatesRaiseLinearAttentionRecall.Schedule r d m → Prop",
+      "value": "fun {r d m : ℕ} (erase : Bool) (g : CausalEraseGatesRaiseLinearAttentionRecall.Schedule r d m) =>\n  ∀ (t : Fin m),\n    Measurable (g t) ∧\n      ∀\n        (h :\n          ↑(Set.Iic t) →\n            CausalEraseGatesRaiseLinearAttentionRecall.Direction d ×\n              CausalEraseGatesRaiseLinearAttentionRecall.Direction r),\n        (g t h).1 ∈ Set.Icc 0 1 ∧ (erase = false → (g t h).1 = 0)",
+      "value_typed": "fun {r d m : ℕ} (erase : Bool) (g : CausalEraseGatesRaiseLinearAttentionRecall.Schedule r d m) =>\n  ∀ (t : Fin m),\n    Measurable (g t) ∧\n      ∀\n        (h :\n          (↑(Set.Iic t) : Type) →\n            CausalEraseGatesRaiseLinearAttentionRecall.Direction d ×\n              CausalEraseGatesRaiseLinearAttentionRecall.Direction r),\n        (g t h).1 ∈ Set.Icc 0 1 ∧ (erase = false → (g t h).1 = 0)"
+    },
+    {
+      "kind": "def",
+      "name": "CausalEraseGatesRaiseLinearAttentionRecall.Direction",
+      "type": "ℕ → Type",
+      "value": "fun (q : ℕ) => ↑(Metric.sphere 0 1)",
+      "value_typed": "fun (q : ℕ) => (↑(Metric.sphere 0 1) : Type)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℝ"
+          ],
+          "name": "CausalEraseGatesRaiseLinearAttentionRecall.M_causal.eq_1",
+          "statement": "∀ (r d : ℕ), CausalEraseGatesRaiseLinearAttentionRecall.M_causal r d = Real.log 2 / 4 * ((↑r : ℝ) * (↑d : ℝ)) / Real.log ((↑r : ℝ) * (↑d : ℝ))"
+        }
+      ],
+      "kind": "def",
+      "name": "CausalEraseGatesRaiseLinearAttentionRecall.M_causal",
+      "type": "ℕ → ℕ → ℝ",
+      "value": "fun (r d : ℕ) => Real.log 2 / 4 * (↑r * ↑d) / Real.log (↑r * ↑d)",
+      "value_typed": "fun (r d : ℕ) => Real.log 2 / 4 * ((↑r : ℝ) * (↑d : ℝ)) / Real.log ((↑r : ℝ) * (↑d : ℝ))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "CausalEraseGatesRaiseLinearAttentionRecall.M_low",
+      "type": "ℕ → ℕ → ℝ",
+      "value": "fun (r d : ℕ) =>\n  ↑r * ↑d / (2 * Real.log (↑r * ↑d) + if r ≤ d then Real.log ↑r else max (Real.log ↑d) (Real.log (↑r / ↑d)))",
+      "value_typed": "fun (r d : ℕ) =>\n  (↑r : ℝ) * (↑d : ℝ) /\n    (2 * Real.log ((↑r : ℝ) * (↑d : ℝ)) +\n      if r ≤ d then Real.log (↑r : ℝ) else max (Real.log (↑d : ℝ)) (Real.log ((↑r : ℝ) / (↑d : ℝ))))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "CausalEraseGatesRaiseLinearAttentionRecall.M_up",
+      "type": "ℕ → ℕ → ℝ",
+      "value": "fun (r d : ℕ) => ↑r * ↑d / (2 * Real.log (↑r * ↑d) + Real.log ↑(min r d))",
+      "value_typed": "fun (r d : ℕ) => (↑r : ℝ) * (↑d : ℝ) / (2 * Real.log ((↑r : ℝ) * (↑d : ℝ)) + Real.log (↑(min r d) : ℝ))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "CausalEraseGatesRaiseLinearAttentionRecall.M_write",
+      "type": "ℕ → ℕ → ℝ",
+      "value": "fun (r d : ℕ) => ↑r * ↑d / (2 * Real.log (↑r * ↑d) + Real.log ↑r)",
+      "value_typed": "fun (r d : ℕ) => (↑r : ℝ) * (↑d : ℝ) / (2 * Real.log ((↑r : ℝ) * (↑d : ℝ)) + Real.log (↑r : ℝ))"
+    },
+    {
+      "kind": "def",
+      "name": "CausalEraseGatesRaiseLinearAttentionRecall.Perfect",
+      "type": "{r d m : ℕ} →\n  CausalEraseGatesRaiseLinearAttentionRecall.Schedule r d m →\n    CausalEraseGatesRaiseLinearAttentionRecall.Sample r d m → Prop",
+      "value": "fun {r d m : ℕ} (g : CausalEraseGatesRaiseLinearAttentionRecall.Schedule r d m)\n    (ω : CausalEraseGatesRaiseLinearAttentionRecall.Sample r d m) =>\n  ∀ (i j : Fin m),\n    i ≠ j →\n      have y := (CausalEraseGatesRaiseLinearAttentionRecall.memory g ω).mulVec (↑(ω i).1).ofLp;\n      (↑(ω j).2).ofLp ⬝ᵥ y < (↑(ω i).2).ofLp ⬝ᵥ y",
+      "value_typed": "fun {r d m : ℕ} (g : CausalEraseGatesRaiseLinearAttentionRecall.Schedule r d m)\n    (ω : CausalEraseGatesRaiseLinearAttentionRecall.Sample r d m) =>\n  ∀ (i j : Fin m),\n    i ≠ j →\n      have y :=\n        (CausalEraseGatesRaiseLinearAttentionRecall.memory g ω).mulVec (↑(ω i).1 : EuclideanSpace ℝ (Fin d)).ofLp;\n      (↑(ω j).2 : EuclideanSpace ℝ (Fin r)).ofLp ⬝ᵥ y < (↑(ω i).2 : EuclideanSpace ℝ (Fin r)).ofLp ⬝ᵥ y"
+    },
+    {
+      "kind": "def",
+      "name": "CausalEraseGatesRaiseLinearAttentionRecall.Sample",
+      "type": "ℕ → ℕ → ℕ → Type",
+      "value": "fun (r d m : ℕ) =>\n  Fin m →\n    CausalEraseGatesRaiseLinearAttentionRecall.Direction d × CausalEraseGatesRaiseLinearAttentionRecall.Direction r"
+    },
+    {
+      "kind": "def",
+      "name": "CausalEraseGatesRaiseLinearAttentionRecall.Schedule",
+      "type": "ℕ → ℕ → ℕ → Type",
+      "value": "fun (r d m : ℕ) =>\n  (t : Fin m) →\n    (↑(Set.Iic t) →\n        CausalEraseGatesRaiseLinearAttentionRecall.Direction d ×\n          CausalEraseGatesRaiseLinearAttentionRecall.Direction r) →\n      ℝ × ℝ",
+      "value_typed": "fun (r d m : ℕ) =>\n  (t : Fin m) →\n    ((↑(Set.Iic t) : Type) →\n        CausalEraseGatesRaiseLinearAttentionRecall.Direction d ×\n          CausalEraseGatesRaiseLinearAttentionRecall.Direction r) →\n      ℝ × ℝ"
+    },
+    {
+      "kind": "def",
+      "name": "CausalEraseGatesRaiseLinearAttentionRecall.capacity",
+      "type": "Bool → ℕ → ℕ → ℕ",
+      "value": "fun (erase : Bool) (r d : ℕ) => sSup (CausalEraseGatesRaiseLinearAttentionRecall.feasible erase r d)"
+    },
+    {
+      "equations": [
+        {
+          "name": "CausalEraseGatesRaiseLinearAttentionRecall.feasible.eq_1",
+          "statement": "∀ (erase : Bool) (r d : ℕ), CausalEraseGatesRaiseLinearAttentionRecall.feasible erase r d = {k : ℕ | ∀ (m : ℕ), 2 ≤ m → m ≤ k → ∃ (g : CausalEraseGatesRaiseLinearAttentionRecall.Schedule r d m), CausalEraseGatesRaiseLinearAttentionRecall.Admissible erase g ∧ 1 / 2 ≤ CausalEraseGatesRaiseLinearAttentionRecall.recallProb g}"
+        }
+      ],
+      "kind": "def",
+      "name": "CausalEraseGatesRaiseLinearAttentionRecall.feasible",
+      "type": "Bool → ℕ → ℕ → Set ℕ",
+      "value": "fun (erase : Bool) (r d : ℕ) =>\n  {k : ℕ |\n    ∀ (m : ℕ),\n      2 ≤ m →\n        m ≤ k →\n          ∃ (g : CausalEraseGatesRaiseLinearAttentionRecall.Schedule r d m),\n            CausalEraseGatesRaiseLinearAttentionRecall.Admissible erase g ∧\n              1 / 2 ≤ CausalEraseGatesRaiseLinearAttentionRecall.recallProb g}"
+    },
+    {
+      "kind": "def",
+      "name": "CausalEraseGatesRaiseLinearAttentionRecall.memory",
+      "type": "{r d m : ℕ} →\n  CausalEraseGatesRaiseLinearAttentionRecall.Schedule r d m →\n    CausalEraseGatesRaiseLinearAttentionRecall.Sample r d m → Matrix (Fin r) (Fin d) ℝ",
+      "value": "fun {r d m : ℕ} (g : CausalEraseGatesRaiseLinearAttentionRecall.Schedule r d m)\n    (ω : CausalEraseGatesRaiseLinearAttentionRecall.Sample r d m) =>\n  List.foldl\n    (fun (S : Matrix (Fin r) (Fin d) ℝ) (t : Fin m) =>\n      have k := (↑(ω t).1).ofLp;\n      have v := (↑(ω t).2).ofLp;\n      have a := g t fun (i : ↑(Set.Iic t)) => ω ↑i;\n      S * (1 - a.1 • Matrix.vecMulVec k k) + a.2 • Matrix.vecMulVec v k)\n    0 (List.finRange m)",
+      "value_typed": "fun {r d m : ℕ} (g : CausalEraseGatesRaiseLinearAttentionRecall.Schedule r d m)\n    (ω : CausalEraseGatesRaiseLinearAttentionRecall.Sample r d m) =>\n  List.foldl\n    (fun (S : Matrix (Fin r) (Fin d) ℝ) (t : Fin m) =>\n      have k := (↑(ω t).1 : EuclideanSpace ℝ (Fin d)).ofLp;\n      have v := (↑(ω t).2 : EuclideanSpace ℝ (Fin r)).ofLp;\n      have a := g t fun (i : (↑(Set.Iic t) : Type)) => ω (↑i : Fin m);\n      S * (1 - a.1 • Matrix.vecMulVec k k) + a.2 • Matrix.vecMulVec v k)\n    0 (List.finRange m)"
+    },
+    {
+      "kind": "def",
+      "name": "CausalEraseGatesRaiseLinearAttentionRecall.recallProb",
+      "type": "{r d m : ℕ} → CausalEraseGatesRaiseLinearAttentionRecall.Schedule r d m → ℝ",
+      "value": "fun {r d m : ℕ} (g : CausalEraseGatesRaiseLinearAttentionRecall.Schedule r d m) =>\n  (CausalEraseGatesRaiseLinearAttentionRecall.sampleLaw r d m).real\n    {ω : CausalEraseGatesRaiseLinearAttentionRecall.Sample r d m |\n      CausalEraseGatesRaiseLinearAttentionRecall.Perfect g ω}"
+    },
+    {
+      "kind": "def",
+      "name": "CausalEraseGatesRaiseLinearAttentionRecall.sampleLaw",
+      "type": "(r d m : ℕ) → MeasureTheory.Measure (CausalEraseGatesRaiseLinearAttentionRecall.Sample r d m)",
+      "value": "fun (r d m : ℕ) =>\n  MeasureTheory.Measure.pi fun (x : Fin m) =>\n    (CausalEraseGatesRaiseLinearAttentionRecall.spherical d).prod\n      (CausalEraseGatesRaiseLinearAttentionRecall.spherical r)"
+    },
+    {
+      "equations": [
+        {
+          "name": "CausalEraseGatesRaiseLinearAttentionRecall.spherical.eq_1",
+          "statement": "∀ (q : ℕ), CausalEraseGatesRaiseLinearAttentionRecall.spherical q = ((MeasureTheory.volume.toSphere : Set (↑(Metric.sphere 0 1) : Type) → ENNReal) Set.univ)⁻¹ • MeasureTheory.volume.toSphere"
+        }
+      ],
+      "kind": "def",
+      "name": "CausalEraseGatesRaiseLinearAttentionRecall.spherical",
+      "type": "(q : ℕ) → MeasureTheory.Measure (CausalEraseGatesRaiseLinearAttentionRecall.Direction q)",
+      "value": "fun (q : ℕ) =>\n  have μ := MeasureTheory.volume.toSphere;\n  (μ Set.univ)⁻¹ • μ",
+      "value_typed": "fun (q : ℕ) =>\n  have μ := MeasureTheory.volume.toSphere;\n  ((μ : Set (↑(Metric.sphere 0 1) : Type) → ENNReal) Set.univ)⁻¹ • μ"
+    },
+    {
+      "kind": "def",
+      "name": "CausalEraseGatesRaiseLinearAttentionRecall.supRecall",
+      "type": "Bool → ℕ → ℕ → ℕ → ℝ",
+      "value": "fun (erase : Bool) (r d m : ℕ) =>\n  sSup\n    {p : ℝ |\n      ∃ (g : CausalEraseGatesRaiseLinearAttentionRecall.Schedule r d m),\n        CausalEraseGatesRaiseLinearAttentionRecall.Admissible erase g ∧\n          p = CausalEraseGatesRaiseLinearAttentionRecall.recallProb g}"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_causal",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_causal",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_low",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_low",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_up",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_up",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_write",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.M_write",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.Perfect",
+      "details": [
+        "Perfect"
+      ],
+      "kind": "shadows_library_name"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.achieving_schedules",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.achieving_schedules",
+      "details": [
+        "InfSet.sInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.capacity",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy",
+      "details": [
+        "InfSet.sInf",
+        "Real.log",
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.feasible",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.gain_curve",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.proposed_ceiling_fails",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.proposed_ceiling_fails",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.scale_comparisons",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.scale_comparisons",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.spherical",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at ENNReal"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.strict_gain",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.strict_gain",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "CausalEraseGatesRaiseLinearAttentionRecall.supRecall",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "CausalEraseGatesRaiseLinearAttentionRecall.achieving_schedules",
+      "statement": "∀ ε ∈ Set.Ioo 0 1, ∀ (r d : ℕ → ℕ), Filter.Tendsto d Filter.atTop Filter.atTop → (∀ (n : ℕ), ↑(d n) ^ ε ≤ ↑(r n) ∧ ↑(r n) ≤ ↑(d n) ^ (1 / ε)) → ∀ (erase : Bool), ∀ δ ∈ Set.Ioo 0 1, ∃ (G : (a b m : ℕ) → CausalEraseGatesRaiseLinearAttentionRecall.Schedule a b m), (∀ (a b m : ℕ), CausalEraseGatesRaiseLinearAttentionRecall.Admissible erase (G a b m)) ∧ Filter.Tendsto (fun (n : ℕ) => sInf {p : ℝ | ∃ (m : ℕ), 2 ≤ m ∧ ↑m ≤ (1 - δ) * (if erase = true then CausalEraseGatesRaiseLinearAttentionRecall.M_low else CausalEraseGatesRaiseLinearAttentionRecall.M_write) (r n) (d n) ∧ p = CausalEraseGatesRaiseLinearAttentionRecall.recallProb (G (r n) (d n) m)}) Filter.atTop (nhds 1)",
+      "statement_sha256": "2fa66c5a1907863b3f0f68d9b8745c1017809dd48d4d7227f5532d6550cf782e",
+      "statement_typed": "∀ ε ∈ Set.Ioo 0 1, ∀ (r d : ℕ → ℕ), Filter.Tendsto d Filter.atTop Filter.atTop → (∀ (n : ℕ), (↑(d n) : ℝ) ^ ε ≤ (↑(r n) : ℝ) ∧ (↑(r n) : ℝ) ≤ (↑(d n) : ℝ) ^ (1 / ε)) → ∀ (erase : Bool), ∀ δ ∈ Set.Ioo 0 1, ∃ (G : (a b m : ℕ) → CausalEraseGatesRaiseLinearAttentionRecall.Schedule a b m), (∀ (a b m : ℕ), CausalEraseGatesRaiseLinearAttentionRecall.Admissible erase (G a b m)) ∧ Filter.Tendsto (fun (n : ℕ) => sInf {p : ℝ | ∃ (m : ℕ), 2 ≤ m ∧ (↑m : ℝ) ≤ (1 - δ) * (if erase = true then CausalEraseGatesRaiseLinearAttentionRecall.M_low else CausalEraseGatesRaiseLinearAttentionRecall.M_write) (r n) (d n) ∧ p = CausalEraseGatesRaiseLinearAttentionRecall.recallProb (G (r n) (d n) m)}) Filter.atTop (nhds 1)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds",
+      "statement": "∀ ε ∈ Set.Ioo 0 1, ∀ (r d : ℕ → ℕ), Filter.Tendsto d Filter.atTop Filter.atTop → (∀ (n : ℕ), ↑(d n) ^ ε ≤ ↑(r n) ∧ ↑(r n) ≤ ↑(d n) ^ (1 / ε)) → Filter.Tendsto (fun (n : ℕ) => Real.log (↑(r n) * ↑(d n)) / ↑(min (r n) (d n))) Filter.atTop (nhds 0) ∧ (∀ᶠ (n : ℕ) in Filter.atTop, ∀ (erase : Bool), IsGreatest (CausalEraseGatesRaiseLinearAttentionRecall.feasible erase (r n) (d n)) (CausalEraseGatesRaiseLinearAttentionRecall.capacity erase (r n) (d n))) ∧ Filter.Tendsto (fun (n : ℕ) => ↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity false (r n) (d n)) / CausalEraseGatesRaiseLinearAttentionRecall.M_write (r n) (d n)) Filter.atTop (nhds 1) ∧ (∀ (δ : ℝ), 0 < δ → ∀ᶠ (n : ℕ) in Filter.atTop, (1 - δ) * CausalEraseGatesRaiseLinearAttentionRecall.M_low (r n) (d n) ≤ ↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity true (r n) (d n)) ∧ ↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity true (r n) (d n)) ≤ (1 + δ) * CausalEraseGatesRaiseLinearAttentionRecall.M_up (r n) (d n)) ∧ ((∀ᶠ (n : ℕ) in Filter.atTop, r n ≤ d n ^ 2) → Filter.Tendsto (fun (n : ℕ) => ↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity true (r n) (d n)) / CausalEraseGatesRaiseLinearAttentionRecall.M_up (r n) (d n)) Filter.atTop (nhds 1))",
+      "statement_sha256": "96a2708d23f345fe0865c4dd9ac2de857a4458c556a357117268458a226435f2",
+      "statement_typed": "∀ ε ∈ Set.Ioo 0 1, ∀ (r d : ℕ → ℕ), Filter.Tendsto d Filter.atTop Filter.atTop → (∀ (n : ℕ), (↑(d n) : ℝ) ^ ε ≤ (↑(r n) : ℝ) ∧ (↑(r n) : ℝ) ≤ (↑(d n) : ℝ) ^ (1 / ε)) → Filter.Tendsto (fun (n : ℕ) => Real.log ((↑(r n) : ℝ) * (↑(d n) : ℝ)) / (↑(min (r n) (d n)) : ℝ)) Filter.atTop (nhds 0) ∧ (∀ᶠ (n : ℕ) in Filter.atTop, ∀ (erase : Bool), IsGreatest (CausalEraseGatesRaiseLinearAttentionRecall.feasible erase (r n) (d n)) (CausalEraseGatesRaiseLinearAttentionRecall.capacity erase (r n) (d n))) ∧ Filter.Tendsto (fun (n : ℕ) => (↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity false (r n) (d n)) : ℝ) / CausalEraseGatesRaiseLinearAttentionRecall.M_write (r n) (d n)) Filter.atTop (nhds 1) ∧ (∀ (δ : ℝ), 0 < δ → ∀ᶠ (n : ℕ) in Filter.atTop, (1 - δ) * CausalEraseGatesRaiseLinearAttentionRecall.M_low (r n) (d n) ≤ (↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity true (r n) (d n)) : ℝ) ∧ (↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity true (r n) (d n)) : ℝ) ≤ (1 + δ) * CausalEraseGatesRaiseLinearAttentionRecall.M_up (r n) (d n)) ∧ ((∀ᶠ (n : ℕ) in Filter.atTop, r n ≤ d n ^ 2) → Filter.Tendsto (fun (n : ℕ) => (↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity true (r n) (d n)) : ℝ) / CausalEraseGatesRaiseLinearAttentionRecall.M_up (r n) (d n)) Filter.atTop (nhds 1))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy",
+      "statement": "∀ ε ∈ Set.Ioo 0 1, ∀ (r d : ℕ → ℕ), Filter.Tendsto d Filter.atTop Filter.atTop → (∀ (n : ℕ), ↑(d n) ^ ε ≤ ↑(r n) ∧ ↑(r n) ≤ ↑(d n) ^ (1 / ε)) → (∀ δ ∈ Set.Ioo 0 1, Filter.Tendsto (fun (n : ℕ) => sInf {p : ℝ | ∃ (m : ℕ), 2 ≤ m ∧ ↑m ≤ (1 - δ) * CausalEraseGatesRaiseLinearAttentionRecall.M_write (r n) (d n) ∧ p = CausalEraseGatesRaiseLinearAttentionRecall.supRecall false (r n) (d n) m}) Filter.atTop (nhds 1)) ∧ (∀ (δ : ℝ), 0 < δ → Filter.Tendsto (fun (n : ℕ) => sSup {p : ℝ | ∃ (m : ℕ), 2 ≤ m ∧ (1 + δ) * CausalEraseGatesRaiseLinearAttentionRecall.M_write (r n) (d n) ≤ ↑m ∧ p = CausalEraseGatesRaiseLinearAttentionRecall.supRecall false (r n) (d n) m}) Filter.atTop (nhds 0)) ∧ (∀ δ ∈ Set.Ioo 0 1, Filter.Tendsto (fun (n : ℕ) => sInf {p : ℝ | ∃ (m : ℕ), 2 ≤ m ∧ ↑m ≤ (1 - δ) * CausalEraseGatesRaiseLinearAttentionRecall.M_low (r n) (d n) ∧ p = CausalEraseGatesRaiseLinearAttentionRecall.supRecall true (r n) (d n) m}) Filter.atTop (nhds 1)) ∧ (∀ (δ : ℝ), 0 < δ → Filter.Tendsto (fun (n : ℕ) => sSup {p : ℝ | ∃ (m : ℕ), 2 ≤ m ∧ (1 + δ) * CausalEraseGatesRaiseLinearAttentionRecall.M_up (r n) (d n) ≤ ↑m ∧ p = CausalEraseGatesRaiseLinearAttentionRecall.supRecall true (r n) (d n) m}) Filter.atTop (nhds 0)) ∧ ∀ (ρ : ℝ), 0 < ρ → Filter.Tendsto (fun (n : ℕ) => Real.log ↑(r n) / Real.log ↑(d n)) Filter.atTop (nhds ρ) → (ρ ≤ 1 → Filter.Tendsto (fun (n : ℕ) => ↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity true (r n) (d n)) / ↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity false (r n) (d n))) Filter.atTop (nhds 1)) ∧ (1 < ρ ∧ ρ ≤ 2 → Filter.Tendsto (fun (n : ℕ) => ↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity true (r n) (d n)) / ↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity false (r n) (d n))) Filter.atTop (nhds ((3 * ρ + 2) / (2 * ρ + 3)))) ∧ (2 < ρ → ∀ (L : ℝ), (MapClusterPt L Filter.atTop fun (n : ℕ) => ↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity true (r n) (d n)) / ↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity false (r n) (d n))) → (3 * ρ + 2) / (3 * ρ + 1) ≤ L ∧ L ≤ (3 * ρ + 2) / (2 * ρ + 3))",
+      "statement_sha256": "c2d5ba90aefc37a537e05dc475157e45a0220600bbb6f52fe5b288daff506967",
+      "statement_typed": "∀ ε ∈ Set.Ioo 0 1, ∀ (r d : ℕ → ℕ), Filter.Tendsto d Filter.atTop Filter.atTop → (∀ (n : ℕ), (↑(d n) : ℝ) ^ ε ≤ (↑(r n) : ℝ) ∧ (↑(r n) : ℝ) ≤ (↑(d n) : ℝ) ^ (1 / ε)) → (∀ δ ∈ Set.Ioo 0 1, Filter.Tendsto (fun (n : ℕ) => sInf {p : ℝ | ∃ (m : ℕ), 2 ≤ m ∧ (↑m : ℝ) ≤ (1 - δ) * CausalEraseGatesRaiseLinearAttentionRecall.M_write (r n) (d n) ∧ p = CausalEraseGatesRaiseLinearAttentionRecall.supRecall false (r n) (d n) m}) Filter.atTop (nhds 1)) ∧ (∀ (δ : ℝ), 0 < δ → Filter.Tendsto (fun (n : ℕ) => sSup {p : ℝ | ∃ (m : ℕ), 2 ≤ m ∧ (1 + δ) * CausalEraseGatesRaiseLinearAttentionRecall.M_write (r n) (d n) ≤ (↑m : ℝ) ∧ p = CausalEraseGatesRaiseLinearAttentionRecall.supRecall false (r n) (d n) m}) Filter.atTop (nhds 0)) ∧ (∀ δ ∈ Set.Ioo 0 1, Filter.Tendsto (fun (n : ℕ) => sInf {p : ℝ | ∃ (m : ℕ), 2 ≤ m ∧ (↑m : ℝ) ≤ (1 - δ) * CausalEraseGatesRaiseLinearAttentionRecall.M_low (r n) (d n) ∧ p = CausalEraseGatesRaiseLinearAttentionRecall.supRecall true (r n) (d n) m}) Filter.atTop (nhds 1)) ∧ (∀ (δ : ℝ), 0 < δ → Filter.Tendsto (fun (n : ℕ) => sSup {p : ℝ | ∃ (m : ℕ), 2 ≤ m ∧ (1 + δ) * CausalEraseGatesRaiseLinearAttentionRecall.M_up (r n) (d n) ≤ (↑m : ℝ) ∧ p = CausalEraseGatesRaiseLinearAttentionRecall.supRecall true (r n) (d n) m}) Filter.atTop (nhds 0)) ∧ ∀ (ρ : ℝ), 0 < ρ → Filter.Tendsto (fun (n : ℕ) => Real.log (↑(r n) : ℝ) / Real.log (↑(d n) : ℝ)) Filter.atTop (nhds ρ) → (ρ ≤ 1 → Filter.Tendsto (fun (n : ℕ) => (↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity true (r n) (d n)) : ℝ) / (↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity false (r n) (d n)) : ℝ)) Filter.atTop (nhds 1)) ∧ (1 < ρ ∧ ρ ≤ 2 → Filter.Tendsto (fun (n : ℕ) => (↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity true (r n) (d n)) : ℝ) / (↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity false (r n) (d n)) : ℝ)) Filter.atTop (nhds ((3 * ρ + 2) / (2 * ρ + 3)))) ∧ (2 < ρ → ∀ (L : ℝ), (MapClusterPt L Filter.atTop fun (n : ℕ) => (↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity true (r n) (d n)) : ℝ) / (↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity false (r n) (d n)) : ℝ)) → (3 * ρ + 2) / (3 * ρ + 1) ≤ L ∧ L ≤ (3 * ρ + 2) / (2 * ρ + 3))"
+    },
+    {
+      "name": "CausalEraseGatesRaiseLinearAttentionRecall.gain_curve",
+      "statement": "StrictMonoOn (fun (x : ℝ) => (3 * x + 2) / (2 * x + 3)) (Set.Icc 1 2) ∧ (∀ x ∈ Set.Ioc 1 2, 1 < (3 * x + 2) / (2 * x + 3) ∧ (3 * x + 2) / (2 * x + 3) ≤ 8 / 7) ∧ (3 * 2 + 2) / (2 * 2 + 3) = 8 / 7",
+      "statement_sha256": "1a63b049c29ee55b4649b8ef7be7c8b1b7a8e87735a512dc4299c6f57a4f8303"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "CausalEraseGatesRaiseLinearAttentionRecall.proposed_ceiling_fails",
+      "statement": "∀ ε ∈ Set.Ioo 0 1, ∀ (r d : ℕ → ℕ), Filter.Tendsto d Filter.atTop Filter.atTop → (∀ (n : ℕ), ↑(d n) ^ ε ≤ ↑(r n) ∧ ↑(r n) ≤ ↑(d n) ^ (1 / ε)) → ∀ δ ∈ Set.Ioo 0 0.92, ∀ (erase : Bool), Filter.Tendsto (fun (n : ℕ) => sSup {p : ℝ | ∃ (m : ℕ), 2 ≤ m ∧ (1 + δ) * CausalEraseGatesRaiseLinearAttentionRecall.M_causal (r n) (d n) ≤ ↑m ∧ p = CausalEraseGatesRaiseLinearAttentionRecall.supRecall erase (r n) (d n) m}) Filter.atTop (nhds 1)",
+      "statement_sha256": "4331f3686d80ae6cc53c48cd30cd0642cefd19501e2f47a2de5b49291e832076",
+      "statement_typed": "∀ ε ∈ Set.Ioo 0 1, ∀ (r d : ℕ → ℕ), Filter.Tendsto d Filter.atTop Filter.atTop → (∀ (n : ℕ), (↑(d n) : ℝ) ^ ε ≤ (↑(r n) : ℝ) ∧ (↑(r n) : ℝ) ≤ (↑(d n) : ℝ) ^ (1 / ε)) → ∀ δ ∈ Set.Ioo 0 0.92, ∀ (erase : Bool), Filter.Tendsto (fun (n : ℕ) => sSup {p : ℝ | ∃ (m : ℕ), 2 ≤ m ∧ (1 + δ) * CausalEraseGatesRaiseLinearAttentionRecall.M_causal (r n) (d n) ≤ (↑m : ℝ) ∧ p = CausalEraseGatesRaiseLinearAttentionRecall.supRecall erase (r n) (d n) m}) Filter.atTop (nhds 1)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "CausalEraseGatesRaiseLinearAttentionRecall.scale_comparisons",
+      "statement": "∀ (r d : ℕ), 2 ≤ r → 2 ≤ d → CausalEraseGatesRaiseLinearAttentionRecall.M_write r d ≤ CausalEraseGatesRaiseLinearAttentionRecall.M_low r d ∧ CausalEraseGatesRaiseLinearAttentionRecall.M_low r d ≤ CausalEraseGatesRaiseLinearAttentionRecall.M_up r d ∧ (r ≤ d ^ 2 → CausalEraseGatesRaiseLinearAttentionRecall.M_low r d = CausalEraseGatesRaiseLinearAttentionRecall.M_up r d) ∧ (r ≤ d → CausalEraseGatesRaiseLinearAttentionRecall.M_write r d = CausalEraseGatesRaiseLinearAttentionRecall.M_low r d ∧ CausalEraseGatesRaiseLinearAttentionRecall.M_low r d = CausalEraseGatesRaiseLinearAttentionRecall.M_up r d) ∧ (d < r → CausalEraseGatesRaiseLinearAttentionRecall.M_write r d < CausalEraseGatesRaiseLinearAttentionRecall.M_low r d) ∧ (d ^ 2 < r → CausalEraseGatesRaiseLinearAttentionRecall.M_low r d = ↑r * ↑d / (2 * Real.log (↑r * ↑d) + Real.log (↑r / ↑d))) ∧ CausalEraseGatesRaiseLinearAttentionRecall.M_write r d > ↑r * ↑d / (3 * Real.log (↑r * ↑d)) ∧ ↑r * ↑d / (3 * Real.log (↑r * ↑d)) = 4 / (3 * Real.log 2) * CausalEraseGatesRaiseLinearAttentionRecall.M_causal r d ∧ 1.923 < 4 / (3 * Real.log 2) ∧ 4 / (3 * Real.log 2) < 1.924",
+      "statement_sha256": "3a50276a16cc404d39d46a68c936a9a8cf43e6fb12a0d9db48403fc206425432",
+      "statement_typed": "∀ (r d : ℕ), 2 ≤ r → 2 ≤ d → CausalEraseGatesRaiseLinearAttentionRecall.M_write r d ≤ CausalEraseGatesRaiseLinearAttentionRecall.M_low r d ∧ CausalEraseGatesRaiseLinearAttentionRecall.M_low r d ≤ CausalEraseGatesRaiseLinearAttentionRecall.M_up r d ∧ (r ≤ d ^ 2 → CausalEraseGatesRaiseLinearAttentionRecall.M_low r d = CausalEraseGatesRaiseLinearAttentionRecall.M_up r d) ∧ (r ≤ d → CausalEraseGatesRaiseLinearAttentionRecall.M_write r d = CausalEraseGatesRaiseLinearAttentionRecall.M_low r d ∧ CausalEraseGatesRaiseLinearAttentionRecall.M_low r d = CausalEraseGatesRaiseLinearAttentionRecall.M_up r d) ∧ (d < r → CausalEraseGatesRaiseLinearAttentionRecall.M_write r d < CausalEraseGatesRaiseLinearAttentionRecall.M_low r d) ∧ (d ^ 2 < r → CausalEraseGatesRaiseLinearAttentionRecall.M_low r d = (↑r : ℝ) * (↑d : ℝ) / (2 * Real.log ((↑r : ℝ) * (↑d : ℝ)) + Real.log ((↑r : ℝ) / (↑d : ℝ)))) ∧ CausalEraseGatesRaiseLinearAttentionRecall.M_write r d > (↑r : ℝ) * (↑d : ℝ) / (3 * Real.log ((↑r : ℝ) * (↑d : ℝ))) ∧ (↑r : ℝ) * (↑d : ℝ) / (3 * Real.log ((↑r : ℝ) * (↑d : ℝ))) = 4 / (3 * Real.log 2) * CausalEraseGatesRaiseLinearAttentionRecall.M_causal r d ∧ 1.923 < 4 / (3 * Real.log 2) ∧ 4 / (3 * Real.log 2) < 1.924"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "CausalEraseGatesRaiseLinearAttentionRecall.strict_gain",
+      "statement": "∀ ε ∈ Set.Ioo 0 1, ∀ (r d : ℕ → ℕ), Filter.Tendsto d Filter.atTop Filter.atTop → (∀ (n : ℕ), ↑(d n) ^ ε ≤ ↑(r n) ∧ ↑(r n) ≤ ↑(d n) ^ (1 / ε)) → ∀ (ρ : ℝ), 0 < ρ → Filter.Tendsto (fun (n : ℕ) => Real.log ↑(r n) / Real.log ↑(d n)) Filter.atTop (nhds ρ) → ((∃ (c : ℝ), 1 < c ∧ ∀ᶠ (n : ℕ) in Filter.atTop, c ≤ ↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity true (r n) (d n)) / ↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity false (r n) (d n))) ↔ 1 < ρ) ∧ (2 < ρ → 1 < (3 * ρ + 2) / (3 * ρ + 1))",
+      "statement_sha256": "8eb9c4601c39c52b23f7322b1fbe5ab0d81896f5f3500d558967b6944f51d9c6",
+      "statement_typed": "∀ ε ∈ Set.Ioo 0 1, ∀ (r d : ℕ → ℕ), Filter.Tendsto d Filter.atTop Filter.atTop → (∀ (n : ℕ), (↑(d n) : ℝ) ^ ε ≤ (↑(r n) : ℝ) ∧ (↑(r n) : ℝ) ≤ (↑(d n) : ℝ) ^ (1 / ε)) → ∀ (ρ : ℝ), 0 < ρ → Filter.Tendsto (fun (n : ℕ) => Real.log (↑(r n) : ℝ) / Real.log (↑(d n) : ℝ)) Filter.atTop (nhds ρ) → ((∃ (c : ℝ), 1 < c ∧ ∀ᶠ (n : ℕ) in Filter.atTop, c ≤ (↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity true (r n) (d n)) : ℝ) / (↑(CausalEraseGatesRaiseLinearAttentionRecall.capacity false (r n) (d n)) : ℝ)) ↔ 1 < ρ) ∧ (2 < ρ → 1 < (3 * ρ + 2) / (3 * ρ + 1))"
+    }
+  ]
+}

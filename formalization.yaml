@@ -1,0 +1,345 @@
+version: "v0.4"
+
+project:
+  name: "When erasing raises linear-attention recall capacity"
+  description: "Lean 4 proofs of the uniform recall thresholds and capacity bounds for causal linear attention with independent uniform spherical keys and values, measurable gates on inclusive histories, erase rates in [0,1] and real writes. For d tending to infinity with d^ε ≤ r ≤ d^(1/ε) for fixed ε in (0,1), the write-only threshold is sharp. With erasure the bounds match for r ≤ d². If log r / log d tends to a positive finite exponent, an eventual fixed capacity gain above one occurs exactly when that exponent exceeds one. The companion result is at https://mathdiscoveries.org/results/when-erasing-raises-linear-attention-recall-capacity."
+  authors: ["Tyler B. Hughes"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["Tyler B. Hughes"]
+
+classification:
+  arxiv: ["cs.LG", "math.PR"]
+  msc2020: ["68T07", "60F10", "60G42"]
+
+sources:
+  - title: "When erasing raises linear-attention recall capacity"
+    authors: ["Tyler B. Hughes"]
+    type: paper
+    id: "https://doi.org/10.5281/zenodo.25828794"
+    location: "https://doi.org/10.5281/zenodo.25828794"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "The companion manuscript gives the model, thresholds and separation question. The seven listed Lean results prove its Proposition 1, Theorems 2 to 5, Proposition 6 and Theorem 7. Companion page: https://mathdiscoveries.org/results/when-erasing-raises-linear-attention-recall-capacity."
+  - title: "Freedman's inequality for matrix martingales"
+    authors: ["Joel A. Tropp"]
+    id: "https://doi.org/10.1214/ECP.v16-1624"
+    type: paper
+    location: "Corollary 1.3"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Also arXiv:1101.3039, read in full. The written proof uses Corollary 1.3, the inequality for rectangular matrices, for the martingale estimates behind achieving_schedules and causal_linear_attention_erasure_dichotomy. The Lean proof does not use it. Lean uses a direct vector argument in vector_concentration. For independent summands the operator estimate in raw_concentration uses a separate trace exponential argument."
+  - title: "Linear Transformers Are Secretly Fast Weight Programmers"
+    authors:
+      - "Imanol Schlag"
+      - "Kazuki Irie"
+      - "Jürgen Schmidhuber"
+    id: "arXiv:2102.11174"
+    type: paper
+    location: "https://arxiv.org/abs/2102.11174"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Linear attention as a matrix memory of outer products."
+  - title: "Parallelizing Linear Transformers with the Delta Rule over Sequence Length"
+    authors:
+      - "Songlin Yang"
+      - "Bailin Wang"
+      - "Yu Zhang"
+      - "Yikang Shen"
+      - "Yoon Kim"
+    id: "arXiv:2406.06484"
+    type: paper
+    location: "https://arxiv.org/abs/2406.06484"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. The delta-rule update, with one strength for erasing and writing."
+  - title: "Attention as Conditioning: What Classical Learning Theory Predicts About Linear Transformers"
+    authors:
+      - "Mu Qiao"
+    id: "arXiv:2508.08289"
+    type: paper
+    location: "https://arxiv.org/abs/2508.08289"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Read in full. Theorem 2 gives identification of order d^2/log d uniform spherical pairs by a sum of outer products at equal widths, as a case of a sufficient condition for any two widths with an unspecified constant. small_load_uniform changes this achievability result to an explicit load: for fixed ε in (0,1), d tending to infinity and d^ε ≤ r ≤ d^(1/ε), the infimum of the recall probabilities with unit writes and zero erasure over integer loads from two through rd/(10 log(rd)) tends to one. The Lean proof is its own, with an exponential moment bound for each ordered pair where the paper uses Bernstein's inequality."
+  - title: "Sharp Capacity Scaling of Spectral Optimizers in Learning Associative Memory"
+    authors:
+      - "Juno Kim"
+      - "Eshaan Nichani"
+      - "Denny Wu"
+      - "Alberto Bietti"
+      - "Jason D. Lee"
+    id: "arXiv:2603.26554"
+    type: paper
+    location: "https://arxiv.org/abs/2603.26554"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract only. Capacity of a linear associative memory trained by one step of Muon, SGD or Newton's method. Not cited in the paper, since it concerns training and has no causal gates."
+  - title: "FG$^2$-GDN: Enhancing Long-Context Gated Delta Networks with Doubly Fine-Grained Control"
+    authors:
+      - "Pingwei Sun"
+      - "Yuxuan Hu"
+      - "Jianchao Tan"
+      - "Xue Wang"
+      - "Jiaqi Zhang"
+      - "Yifan Lu"
+      - "Yerui Sun"
+      - "Yuchen Xie"
+      - "Xunliang Cai"
+    id: "arXiv:2604.19021"
+    type: paper
+    location: "https://arxiv.org/abs/2604.19021"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract only. A gated delta network with channel-wise strengths and separate control of erasing and writing. Not cited in the paper. The abstract states no capacity theorem."
+  - title: "Sharp Capacity Thresholds in Linear Associative Memory: From Top-1 Retrieval to Tail-Average Learning"
+    authors:
+      - "Nicholas Barnfield"
+      - "Juno Kim"
+      - "Eshaan Nichani"
+      - "Jason D. Lee"
+      - "Yue M. Lu"
+    id: "arXiv:2605.05189"
+    type: paper
+    location: "https://arxiv.org/abs/2605.05189"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Sharp threshold d^2/(n log n) = 2 for square matrices computed from all Gaussian pairs, constant 8 for the correlation matrix memory, and adaptive sparse repair."
+  - title: "Factual recall in linear associative memories: sharp asymptotics and mechanistic insights"
+    authors:
+      - "Alessio Giorlandino"
+      - "Sebastian Goldt"
+      - "Antoine Maillard"
+    id: "arXiv:2605.10795"
+    type: paper
+    location: "https://arxiv.org/abs/2605.10795"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. The constant 1/2 for n log n/d^2 in a decoupled version of the square problem. Section 5.2 of version 2 derives it by statistical physics as Result 1. Theorem 1 proves the capacity threshold of the decoupled problem rigorously, and Corollary 1 states the value 1/2 at full rank for the decoupled and the original problem."
+  - title: "Gated DeltaNet-2: Decoupling Erase and Write in Linear Attention"
+    authors:
+      - "Ali Hatamizadeh"
+      - "Yejin Choi"
+      - "Jan Kautz"
+    id: "arXiv:2605.22791"
+    type: paper
+    location: "https://arxiv.org/abs/2605.22791"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Separate channel-wise erase and write gates with values in [0,1], and a decay."
+  - title: "CARVE: Content-Aware Recurrent with Value Efficiency for Chunk-Parallel Linear Attention"
+    authors:
+      - "Sayak Dutta"
+    id: "arXiv:2606.27229"
+    type: paper
+    location: "https://arxiv.org/abs/2606.27229"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract only. A recurrent memory whose erase and write gates also read the stored state. Not cited in the paper, since the abstract states no capacity threshold for random pairs."
+  - title: "Kernelized Linear Attention: Breaking the Capacity Wall with Symmetric Cones"
+    authors:
+      - "Ayoub Ghriss"
+      - "Sourav Chakraborty"
+    id: "arXiv:2607.17419"
+    type: paper
+    location: "https://arxiv.org/abs/2607.17419"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract only. Kernel feature maps and recall as a spherical packing problem. Not cited in the paper, since it concerns feature maps and not gates."
+  - title: "A Geometry-Based Capacity Theory for Finite-Feature Associative Memory"
+    authors:
+      - "Jianhai Zhang"
+      - "Donghao Zhang"
+      - "Pattarawut Charatpangoon"
+      - "Bijoy Menon"
+      - "M. Ethan MacDonald"
+      - "Wu Qiu"
+      - "Aravind Ganesh"
+    id: "arXiv:2610.09056"
+    type: paper
+    location: "https://arxiv.org/abs/2610.09056"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract only. Retrieval quality of a Hebbian memory with finitely many features. Not cited in the paper, since it has no erase gates and another measure of recall."
+  - title: "Eliciting the Recall Capacity of Linear Attention"
+    authors:
+      - "Johan Lindqvist"
+      - "Antonio Orvieto"
+    id: "arXiv:2611.32969"
+    type: paper
+    location: "https://arxiv.org/abs/2611.32969"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract only. Measured recall of trained linear-attention models."
+  - title: "Interference-Aware DeltaNet for Streaming Data"
+    authors:
+      - "Sanghyeok Chu"
+      - "Pyunghwan Ahn"
+      - "Gwangmo Song"
+      - "Seung Hwan Kim"
+      - "Honglak Lee"
+      - "Bohyung Han"
+    id: "arXiv:2611.34985"
+    type: paper
+    location: "https://arxiv.org/abs/2611.34985"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract only. A delta rule that chooses its write direction to reduce interference with past keys. Not cited in the paper. The abstract states no capacity theorem."
+  - title: "Above the Critical Load: Maximizing Factual Recall in a Saturated Linear Associative Memory"
+    authors:
+      - "HanGyeol Lee"
+      - "Ananda Phan Iman"
+      - "Chang Wook Ahn"
+    id: "arXiv:2612.00075"
+    type: paper
+    location: "https://arxiv.org/abs/2612.00075"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Largest recalled fraction above the perfect-recall threshold."
+  - title: "Linear Attention Has Superlinear Capacity"
+    authors:
+      - "Hao Guo"
+      - "Sudhaunshu Hardikar"
+      - "Simon Dennis"
+      - "Rivaan Patil"
+      - "Kevin Shabahang"
+    id: "arXiv:2612.03155"
+    type: paper
+    location: "https://arxiv.org/abs/2612.03155"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Capacity of a Hebbian memory that must serve every assignment of values to keys."
+  - title: "Why Edits Erase Untouched Facts: Capacity Separation in Delta-Rule Memory"
+    authors:
+      - "Zhecheng Hu"
+      - "Yuanyi Xu"
+      - "Siyu Li"
+      - "Zhixu Li"
+      - "Wei Wang"
+    id: "arXiv:2612.13272"
+    type: paper
+    location: "https://arxiv.org/abs/2612.13272"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Fewer than 4 d_k/gamma^2 retrievable edits for coupled delta writes at raw margin gamma."
+  - title: "How Long Can a Delta-Rule Memory Keep a Changing Fact?"
+    authors:
+      - "Şerban Sabău"
+    id: "arXiv:2612.43991"
+    type: paper
+    location: "https://arxiv.org/abs/2612.43991"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Upper bound on the half-life of a stored fact."
+  - title: "Correlation Matrix Memories"
+    authors:
+      - "Teuvo Kohonen"
+    id: "doi:10.1109/tc.1972.5008975"
+    type: paper
+    location: "https://doi.org/10.1109/tc.1972.5008975"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract only. The correlation matrix memory."
+  - title: "Gated Delta Networks: Improving Mamba2 with Delta Rule"
+    authors:
+      - "Songlin Yang"
+      - "Jan Kautz"
+      - "Ali Hatamizadeh"
+    id: "arXiv:2412.06464"
+    type: paper
+    location: "https://arxiv.org/abs/2412.06464"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. The gated delta rule, which adds a decay and keeps one strength for erasing and writing."
+  - title: "Understanding Factual Recall in Transformers via Associative Memories"
+    authors:
+      - "Eshaan Nichani"
+      - "Jason D. Lee"
+      - "Alberto Bietti"
+    id: "arXiv:2412.06538"
+    type: paper
+    location: "https://arxiv.org/abs/2412.06538"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Read in full. Theorem 1 gives recall of N facts by a sum of outer products of spherical embeddings when d^2 is at least N times a power of log N. There different inputs have different outputs, keys and values have the same dimension, and the rivals are all outputs, stored or not. small_load_uniform takes only the stored values as rivals. For these it changes the result to an explicit load and allows unequal dimensions: for fixed ε in (0,1), d tending to infinity and d^ε ≤ r ≤ d^(1/ε), the infimum of the recall probabilities with unit writes and zero erasure over integer loads from two through rd/(10 log(rd)) tends to one. The Lean proof is its own, with an exponential moment bound for each ordered pair where the paper uses a variance bound and hypercontractivity."
+  - title: "Capacity of a Hebbian linear-attention memory: identification against reconstruction"
+    authors:
+      - "Kunal Tyagi"
+    id: "https://hexagonmath.org/abs/2612.07274"
+    type: paper
+    location: "https://hexagonmath.org/abs/2612.07274"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract only. Capacity of a Hebbian memory over all bindings of fixed keys and values."
+  - title: "Capacity of Linear-Attention Memory (Hebbian, GLA, and DeltaNet)"
+    authors:
+      - "Ivan Reznikov"
+    id: "https://doi.org/10.5281/zenodo.25687334"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25687334"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Worst-case capacities over all bindings of plain, decayed and fixed-step delta-rule memories."
+
+lean:
+  version: "leanprover/lean4:v4.35.0"
+  mathlib_version: "v4.35.0"
+  target: "CausalEraseGatesRaiseLinearAttentionRecall"
+  challenge_file: "Challenge.lean"
+  solution_file: "Solution.lean"
+  comparator_config: "comparator.json"
+  verify_file: "CausalEraseGatesRaiseLinearAttentionRecall/Verify.lean"
+  sanity_file: "CausalEraseGatesRaiseLinearAttentionRecall/Sanity.lean"
+
+verification:
+  status: "verified"
+  compared_theorems: 7
+  exact_claims: 20
+  total_claims: 20
+  claims_counted_in: "CausalEraseGatesRaiseLinearAttentionRecall/receipt.json"
+  sorry_count: 0
+  native_decide_count: 0
+  human_refereed: false
+  disclosure: "Generated by AI systems. No human mathematician has yet refereed the proof."
+
+related_formalizations: []
+
+status:
+  scope: "All seven declarations proved in the stated regime. The general erasure bounds can differ above r = d²."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "Remote Lake builds"
+      prompting_notes: "Formalization from the mathematical statement and proof."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "The section numbers are those of sources/proof.md. For its Section 5 Lean proves strict monotonicity by cross multiplication. For its Sections 1 through 4 Lean uses finite estimates, with direct concentration proofs in place of the matrix Freedman inequality. See sources/lean-proof.md."
+
+review:
+  status: unchecked
+  reviewers: []
+
+alignment:
+  namespace: "CausalEraseGatesRaiseLinearAttentionRecall"
+  theorems:
+    - name: "causal_linear_attention_erasure_dichotomy"
+      informal: "Under the dimension and sample assumptions of the project, both schedule classes satisfy uniform lower and upper probability limits at their respective scales. The capacity ratio has the stated limits or cluster bounds when the log ratio converges to a positive finite exponent."
+    - name: "achieving_schedules"
+      informal: "In this regime each class admits schedules with success tending uniformly to one for integer loads from two through (1−δ) times its lower scale, for fixed δ in (0,1)."
+    - name: "scale_comparisons"
+      informal: "For r,d at least two, the lower erasure scale lies between the write-only and upper erasure scales. The lower and upper scales agree for r at most d squared. Above the linear boundary the lower scale strictly exceeds the write-only scale."
+    - name: "capacity_bounds"
+      informal: "In this regime the half-probability capacities have eventual maxima and obey the asymptotic scale bounds, with matching erasure scales for r eventually at most d squared."
+    - name: "strict_gain"
+      informal: "In this regime with log r / log d tending to a positive finite exponent, an eventual fixed capacity gain above one holds exactly when the exponent exceeds one."
+    - name: "gain_curve"
+      informal: "The rational function (3x+2)/(2x+3) increases strictly on [1,2] and reaches 8/7 at 2."
+    - name: "proposed_ceiling_fails"
+      informal: "In this regime for each class and fixed δ in (0,0.92), the optimal recall supremum over integer loads at least two and at least (1+δ) times the proposed scale tends to one."

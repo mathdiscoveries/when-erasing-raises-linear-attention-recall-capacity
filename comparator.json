@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CausalEraseGatesRaiseLinearAttentionRecall.causal_linear_attention_erasure_dichotomy",
+    "CausalEraseGatesRaiseLinearAttentionRecall.achieving_schedules",
+    "CausalEraseGatesRaiseLinearAttentionRecall.scale_comparisons",
+    "CausalEraseGatesRaiseLinearAttentionRecall.capacity_bounds",
+    "CausalEraseGatesRaiseLinearAttentionRecall.strict_gain",
+    "CausalEraseGatesRaiseLinearAttentionRecall.gain_curve",
+    "CausalEraseGatesRaiseLinearAttentionRecall.proposed_ceiling_fails"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}
