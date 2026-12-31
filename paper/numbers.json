@@ -1,0 +1,201 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "order_1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gain_1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "order_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gain_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "curve_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "order_3/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gain_3/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "curve_3/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "order_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gain_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "curve_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "order_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gain_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "curve_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "order_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gain_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "curve_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "peak",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "quadratic_boundary",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ceiling_factor",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "steering_write",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "steering_erase",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "example_early_loss",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "example_recall",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "c_max": {
+      "auxiliary": false,
+      "key": "c_max",
+      "note": "Largest c allowed by delta <= 1/2",
+      "ratio": null,
+      "raw": "1.25e-05",
+      "tex": "0.0000125",
+      "word": null
+    },
+    "ex_loss": {
+      "auxiliary": false,
+      "key": "ex_loss",
+      "note": "Item 1 loses to item 2 by this after two steps",
+      "ratio": null,
+      "raw": "0.1",
+      "tex": "0.1",
+      "word": null
+    },
+    "ex_margin": {
+      "auxiliary": false,
+      "key": "ex_margin",
+      "note": "Smallest margin after three steps",
+      "ratio": null,
+      "raw": "0.25355339059327375",
+      "tex": "0.254",
+      "word": null
+    },
+    "hi_three": {
+      "auxiliary": false,
+      "key": "hi_three",
+      "note": "M_up/M_write at rho = 3",
+      "ratio": null,
+      "raw": "11/9",
+      "tex": "11/9",
+      "word": null
+    },
+    "lo_three": {
+      "auxiliary": false,
+      "key": "lo_three",
+      "note": "M_low/M_write at rho = 3",
+      "ratio": null,
+      "raw": "11/10",
+      "tex": "11/10",
+      "word": null
+    },
+    "logq_need": {
+      "auxiliary": false,
+      "key": "logq_need",
+      "note": "Lower bound on log(rd) needed for 2 L^6 A_1 <= 1",
+      "ratio": null,
+      "raw": "82000000.0",
+      "tex": "82\\cdot10^6",
+      "word": null
+    },
+    "mup_million": {
+      "auxiliary": false,
+      "key": "mup_million",
+      "note": "M_up in millions at d=1024, r=d^2",
+      "ratio": null,
+      "raw": "22.129742923998148",
+      "tex": "22.1",
+      "word": null
+    },
+    "mw_million": {
+      "auxiliary": false,
+      "key": "mw_million",
+      "note": "M_write in millions at d=1024, r=d^2",
+      "ratio": null,
+      "raw": "19.363525058498375",
+      "tex": "19.4",
+      "word": null
+    }
+  }
+}
